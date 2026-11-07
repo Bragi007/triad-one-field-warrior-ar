@@ -1,0 +1,14 @@
+$grp LL_MissionDescription : "{4A2582FF7C761EAE}Prefabs/Map/LL_MissionDescription.et" {
+ MissionConditions {
+  coords 635.731 19.563 2090.83
+  m_sTitle "Situation and objective"
+  m_sTextData "2019 год. На фоне напряженных мировых отношений войска НАТО принимают решение о вторжении в РФ — на ближайшую военную базу, граничащую со странами НАТО."
+ }
+ MissionRules {
+  coords 667.192 19.563 2086.415
+  m_sTitle "Условности миссии"
+  m_sTextData "Обороняющимся запрещено покидать красный маркер"\
+  " Всем рекомендуется не заходить в воду"\
+  ""
+ }
+}

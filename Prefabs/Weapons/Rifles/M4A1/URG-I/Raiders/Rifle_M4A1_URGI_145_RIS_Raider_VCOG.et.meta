@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{F2D7E5EED9C5F66C}Prefabs/Weapons/Rifles/M4A1/URG-I/Raiders/Rifle_M4A1_URGI_145_RIS_Raider_VCOG.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

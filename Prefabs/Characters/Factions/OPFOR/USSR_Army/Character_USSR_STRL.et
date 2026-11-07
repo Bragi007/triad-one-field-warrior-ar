@@ -1,0 +1,69 @@
+SCR_ChimeraCharacter : "{9FFEF10757E742EB}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Crew.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Enabled 0
+       AllowedItemTypes {
+       }
+      }
+     }
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{5D7CC173E6675BF7}" {
+     PrefabsToSpawn {
+      "{F849217AB3BA88BE}Prefabs/Items/Equipment/Maps/Map_Paper_01/PaperMap_01_folded_USSR.et" "{062E2F1D7F6739D6}Prefabs/Items/Equipment/Accessories/ETool_MPL50/ETool_MPL50_FreeRoamBuilding_Gadget.et"
+     }
+    }
+    ItemsInitConfigurationItem "{5D7CC173E6675BF5}" {
+    }
+    ItemsInitConfigurationItem "{66D2509C9D9DE93E}" {
+     PrefabsToSpawn {
+      "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66AA339620A74B8D}" {
+     PrefabsToSpawn {
+      "{2002ACD82B618CE1}Prefabs/Weapons/Magazines/9x19_PP19_30rnd/Magazine_9x19_PP19_30rnd_Ball_7N15.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66AA3396353781ED}" {
+     PrefabsToSpawn {
+      "{2002ACD82B618CE1}Prefabs/Weapons/Magazines/9x19_PP19_30rnd/Magazine_9x19_PP19_30rnd_Ball_7N15.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66AA339639B09AA1}" {
+     PrefabsToSpawn {
+      "{2002ACD82B618CE1}Prefabs/Weapons/Magazines/9x19_PP19_30rnd/Magazine_9x19_PP19_30rnd_Ball_7N15.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66A96BD258A86626}" {
+     PrefabsToSpawn {
+      "{2002ACD82B618CE1}Prefabs/Weapons/Magazines/9x19_PP19_30rnd/Magazine_9x19_PP19_30rnd_Ball_7N15.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66A96BD26419338D}" {
+     PrefabsToSpawn {
+      "{2002ACD82B618CE1}Prefabs/Weapons/Magazines/9x19_PP19_30rnd/Magazine_9x19_PP19_30rnd_Ball_7N15.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66EA1D184FD412A6}" {
+     PrefabsToSpawn {
+      "{2002ACD82B618CE1}Prefabs/Weapons/Magazines/9x19_PP19_30rnd/Magazine_9x19_PP19_30rnd_Ball_7N15.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66EA1D1852C445F2}" {
+     PrefabsToSpawn {
+      "{2002ACD82B618CE1}Prefabs/Weapons/Magazines/9x19_PP19_30rnd/Magazine_9x19_PP19_30rnd_Ball_7N15.et"
+     }
+    }
+   }
+  }
+ }
+}

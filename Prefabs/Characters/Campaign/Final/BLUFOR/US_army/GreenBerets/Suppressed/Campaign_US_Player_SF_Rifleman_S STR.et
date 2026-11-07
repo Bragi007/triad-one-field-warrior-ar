@@ -1,0 +1,14 @@
+SCR_ChimeraCharacter : "{FC6BBE32E4C0FFEF}Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Rifleman_S.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{66AE0E2542ABF95F}" {
+     PrefabsToSpawn {
+      "{510D91A66E248734}Prefabs/Items/Equipment/Radios/Radio_ANPRC152A_US.et"
+     }
+    }
+   }
+  }
+ }
+}

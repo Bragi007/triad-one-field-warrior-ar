@@ -1,0 +1,12 @@
+GameEntity : "{3CE3D1BD00FD06D6}Prefabs/Characters/HeadGear/Helmets/Helmet_LShZ/Helmet_LShZ_new_base.et" {
+ ID "50D485E1435D6C72"
+ components {
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   Slots {
+    RHS_LoadoutSlotInfo NVG {
+     Enabled 0
+    }
+   }
+  }
+ }
+}

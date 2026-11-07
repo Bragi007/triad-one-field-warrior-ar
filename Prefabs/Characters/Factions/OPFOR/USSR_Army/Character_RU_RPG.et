@@ -1,0 +1,61 @@
+SCR_ChimeraCharacter : "{1C78331E156A3D65}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_AT.et" {
+ ID "200D264F0EEA1A28"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Enabled 0
+       AllowedItemTypes {
+       }
+      }
+     }
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{5D7CC173E6675BF5}" {
+     PrefabsToSpawn {
+      "{0E9742111055A6C0}Prefabs/Items/Equipment/Radios/Radio_R187P1_RU.et"
+     }
+    }
+    ItemsInitConfigurationItem "{54A68D62A07358B0}" {
+     PrefabsToSpawn {
+      "{609E216CBF8D0B68}Prefabs/Weapons/Ammo/Ammo_Rocket_PG7VL.et" "{4A3B196E4EA820E9}Prefabs/Weapons/Ammo/RPG/RHS_AmmoRocket_OG7V.et" "{4A3B196E4EA820E9}Prefabs/Weapons/Ammo/RPG/RHS_AmmoRocket_OG7V.et"
+     }
+    }
+    ItemsInitConfigurationItem "{5D2678DEBC352693}" {
+     PrefabsToSpawn + {
+      "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66AA33972D8E64FC}" {
+     PrefabsToSpawn {
+      "{3A1412788B259685}Prefabs/Weapons/Magazines/545x39_AK12_30rnd/Magazine_545x39_AK12_30rnd_AP_7N22.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66A96BD019D132C0}" {
+     PrefabsToSpawn {
+      "{3A1412788B259685}Prefabs/Weapons/Magazines/545x39_AK12_30rnd/Magazine_545x39_AK12_30rnd_AP_7N22.et" "{3A1412788B259685}Prefabs/Weapons/Magazines/545x39_AK12_30rnd/Magazine_545x39_AK12_30rnd_AP_7N22.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66F00B23A4F6D687}" {
+     PrefabsToSpawn {
+      "{3A1412788B259685}Prefabs/Weapons/Magazines/545x39_AK12_30rnd/Magazine_545x39_AK12_30rnd_AP_7N22.et" "{3A1412788B259685}Prefabs/Weapons/Magazines/545x39_AK12_30rnd/Magazine_545x39_AK12_30rnd_AP_7N22.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66F00B23A44C6905}" {
+     PrefabsToSpawn {
+      "{3A1412788B259685}Prefabs/Weapons/Magazines/545x39_AK12_30rnd/Magazine_545x39_AK12_30rnd_AP_7N22.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66F00B23A66BBFE3}" {
+     PrefabsToSpawn {
+     }
+    }
+   }
+  }
+ }
+}

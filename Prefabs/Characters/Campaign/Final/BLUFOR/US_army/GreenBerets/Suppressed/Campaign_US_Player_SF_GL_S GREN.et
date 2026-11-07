@@ -1,0 +1,14 @@
+SCR_ChimeraCharacter : "{35D0632E8E0FC83D}Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_GL_S.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{66AE0E2A9BE3F40C}" {
+     PrefabsToSpawn {
+      "{510D91A66E248734}Prefabs/Items/Equipment/Radios/Radio_ANPRC152A_US.et"
+     }
+    }
+   }
+  }
+ }
+}

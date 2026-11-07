@@ -1,0 +1,123 @@
+PolylineShapeEntity RussionBaseZone {
+ coords 657.923 19.594 2137.931
+ Points {
+  ShapePoint "{6AB6CEF982842A74}" {
+   Position 0 0 0
+  }
+  ShapePoint "{6AB6CEF98284D857}" {
+   Position 5 0 0
+  }
+  ShapePoint "{6AB6CEF67DEDB3FB}" {
+   Position 50.828 -0.033 4.017
+  }
+  ShapePoint "{6AB6CEF67FB3ED56}" {
+   Position 81.502 -0.031 2.458
+  }
+  ShapePoint "{6AB6CEF67E80AAD1}" {
+   Position 79.954 -0.032 -37.599
+  }
+  ShapePoint "{6AB6CEF679D8BCBF}" {
+   Position 51.987 -0.032 -37.323
+  }
+  ShapePoint "{6AB6CEF6794B0E8E}" {
+   Position 51.441 -0.032 -59.008
+  }
+  ShapePoint "{6AB6CEF678BC1397}" {
+   Position -13.201 -0.032 -58.685
+  }
+  ShapePoint "{6AB6CEF67BF47E00}" {
+   Position -12.404 -0.032 -30.509
+  }
+  ShapePoint "{6AB6CEF67ABFA09C}" {
+   Position -11.826 -0.032 -18.082
+  }
+  ShapePoint "{6AB6CEF675AF7426}" {
+   Position -12.071 -0.032 -3.737
+  }
+  ShapePoint "{6AB6CEF674E651C3}" {
+   Position -3.566 0 0.349
+  }
+  ShapePoint "{6AB6CEF671207958}" {
+   Position 10.079 -0.032 0.488
+  }
+ }
+ IsClosed 1
+}
+GenericEntity BaseCapture : "{0966A23E54B971A6}Prefabs/Triggers/LL_Trigger_ZoneCapture.et" {
+ components {
+  LL_TriggerZoneCapture "{69BB4EC6DDE48C6F}" {
+   m_sZoneEntityName "RussianBaseZone"
+   m_sZoneDisplayName "Russian Base"
+   m_sAttackerFaction "US"
+   m_sDefenderFaction "USSR"
+   m_aFlagNames {
+    "Flag1"
+   }
+   m_aConditions {
+    LL_TriggerFactionCondition "{69BD22C0D8849EA6}" {
+     m_sFaction "US"
+     m_sVersusFaction "USSR"
+    }
+    LL_TriggerFactionCondition "{69BD22C261674367}" {
+     m_sFaction "US"
+    }
+   }
+  }
+ }
+ coords 654.227 19.563 2111.023
+}
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ USSRLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Победа НАТО РФ понесли критические потери"
+    m_iThreshold 3
+   }
+  }
+  coords 657.599 19.563 2101.182
+ }
+ USLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Победа РФ НАТО понесли критические потери"
+    m_sFactionKey "US"
+    m_iThreshold 7
+   }
+  }
+  coords 668.21 19.563 2083.121
+ }
+}
+GenericEntity MissionTimer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "Победа РФ"
+   m_iSeconds 4800
+  }
+ }
+ coords 678.055 19.563 2081.967
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ USSRSupremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа НАТО создано четырёхкратное преводсходство "
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 682.109 19.562 2086.276
+ }
+ USSupremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа РФ создано четырёхкратное превосходство "
+    m_sFactionKey "USSR"
+    m_sVersusFaction "US"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 681.228 19.562 2093.049
+ }
+}
+GenericEntity Flag1 : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
+ coords 661.518 41.267 2086.06
+}

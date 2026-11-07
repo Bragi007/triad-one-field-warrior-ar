@@ -1,0 +1,66 @@
+SCR_ChimeraCharacter : "{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman.et" {
+ ID "200D264F0EEA1A28"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Enabled 0
+       AllowedItemTypes {
+       }
+      }
+     }
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{5D7CC173E6675BF7}" {
+     PrefabsToSpawn {
+      "{F849217AB3BA88BE}Prefabs/Items/Equipment/Maps/Map_Paper_01/PaperMap_01_folded_USSR.et" "{062E2F1D7F6739D6}Prefabs/Items/Equipment/Accessories/ETool_MPL50/ETool_MPL50_FreeRoamBuilding_Gadget.et"
+     }
+    }
+    ItemsInitConfigurationItem "{5D7CC173E6675BF5}" {
+     PrefabsToSpawn {
+      "{0E9742111055A6C0}Prefabs/Items/Equipment/Radios/Radio_R187P1_RU.et"
+     }
+    }
+    ItemsInitConfigurationItem "{54A68D64D7F9124F}" {
+     PrefabsToSpawn {
+      "{62DEC638B985B3FE}Prefabs/Weapons/Magazines/545x39_AK12_30rnd/Magazine_545x39_AK12_30rnd_4AP_1Tracer_7N10_7T3.et" "{62DEC638B985B3FE}Prefabs/Weapons/Magazines/545x39_AK12_30rnd/Magazine_545x39_AK12_30rnd_4AP_1Tracer_7N10_7T3.et" "{3A1412788B259685}Prefabs/Weapons/Magazines/545x39_AK12_30rnd/Magazine_545x39_AK12_30rnd_AP_7N22.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66D2509A3AF559F7}" {
+     PrefabsToSpawn {
+      "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66A96BD51BA28F7C}" {
+     PrefabsToSpawn {
+      "{3A1412788B259685}Prefabs/Weapons/Magazines/545x39_AK12_30rnd/Magazine_545x39_AK12_30rnd_AP_7N22.et" "{3A1412788B259685}Prefabs/Weapons/Magazines/545x39_AK12_30rnd/Magazine_545x39_AK12_30rnd_AP_7N22.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66A96BD527ACBE21}" {
+     PrefabsToSpawn {
+      "{3A1412788B259685}Prefabs/Weapons/Magazines/545x39_AK12_30rnd/Magazine_545x39_AK12_30rnd_AP_7N22.et" "{3A1412788B259685}Prefabs/Weapons/Magazines/545x39_AK12_30rnd/Magazine_545x39_AK12_30rnd_AP_7N22.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66EEFB96547D35EE}" {
+     PrefabsToSpawn {
+      "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66EEFB9657CBF8E4}" {
+     PrefabsToSpawn {
+      "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+     }
+    }
+    ItemsInitConfigurationItem "{66EEFB9657BCA52B}" {
+     PrefabsToSpawn {
+     }
+    }
+   }
+  }
+ }
+}

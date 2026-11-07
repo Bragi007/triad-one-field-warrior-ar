@@ -1,0 +1,24 @@
+GameProject {
+ ID "OneFieldWarrior"
+ GUID "6AA2DE36962F0EBF"
+ TITLE "One field warrior"
+ Dependencies {
+  "58D0FB3206B6F859" "699319AAA5BFC57F" "6044F5AB4E6F9D5A" "66A513FA8DEEB7C0" "DEADC0DE00000007" "69FF2C2B633BBC25" "5B02128D896F7DE8"
+ }
+ Configurations {
+  GameProjectConfig PC {
+   DefaultSettings EngineUserSettings "{5702F087A781A9FC}" {
+   }
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}
