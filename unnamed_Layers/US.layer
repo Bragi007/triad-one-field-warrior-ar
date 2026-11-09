@@ -1,3 +1,41 @@
+$grp Vehicle : "{03708F7E58BB7A53}Prefabs/Vehicles/Wheeled/M998/M1151_armed_M2HB.et" {
+ M1151_armed_M2HB1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US1"
+   }
+  }
+  coords 3540.514 35.403 4491.617
+  angles -3.557 -135.866 0
+ }
+ M1151_armed_M2HB2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US2"
+   }
+  }
+  coords 3522.429 34.089 4472.413
+  angles -2.49 -134.447 0
+ }
+ M1151_armed_M2HB3 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US3"
+   }
+  }
+  coords 3501.171 32.854 4450.212
+  angles -1.737 -137.302 0
+ }
+ M1151_armed_M2HB4 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US4"
+   }
+  }
+  coords 3479.132 32.318 4427.223
+  angles -1.065 -138.053 0
+ }
+}
 $grp Vehicle : "{45DDFA40E1CB6B82}Prefabs/Vehicles/Wheeled/Stryker/M1296/Stryker_Dragoon.et" {
  Stryker_Dragoon1 {
   components {
@@ -79,106 +117,54 @@ $grp Vehicle : "{B4FB836E882E1A05}Prefabs/Vehicles/Wheeled/M998/M998_USAF.et" {
   coords 3099.68 180 1620.226
  }
 }
+$grp Vehicle : "{CC55611936C21F25}Prefabs/Vehicles/Wheeled/M998/M1025_USAF.et" {
+ M1025_USAF1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "KS"
+   }
+  }
+  coords 3561.596 38.277 4514.295
+  angles -8.105 -138.298 0
+ }
+ M1025_USAF2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US1"
+   }
+  }
+  coords 3534.74 34.907 4485.72
+  angles -3.135 -138.298 0
+ }
+ M1025_USAF3 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US2"
+   }
+  }
+  coords 3515.771 33.666 4465.521
+  angles -3.225 -138.298 0
+ }
+ M1025_USAF4 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US3"
+   }
+  }
+  coords 3495.273 32.611 4443.867
+  angles -1.861 -138.298 0
+ }
+ M1025_USAF5 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US4"
+   }
+  }
+  coords 3473.444 32.219 4420.574
+  angles -1.389 -138.298 0
+ }
+}
 $grp SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
- US4 {
-  components {
-   AIFormationComponent "{507E9DC12F541FE6}" {
-    DefaultFormation "line"
-   }
-   LL_GroupCallsign "{6AB52D6E5DCA5CB7}" {
-    m_iCompany 0
-    m_iPlatoon 1
-    m_iSquad 3
-   }
-  }
-  coords 3481.578 32.238 4415.651
-  angles 0 -47.703 0
-  m_aUnitPrefabSlots {
-   "{7FBD404F4FEE5FF2}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_KO.et"
-   "{7FBD404F4FEE5FF1}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_ZKO.et"
-   "{4B92BAC985CF4016}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_PUL.et"
-   "{FB02468254ABD81F}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_PomPul.et"
-   "{D9D9F572A11A56B8}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_TRUB.et"
-   "{524DA01F6293E865}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_GREN.et"
-   "{1F6817FAAB731DF0}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_STR.et"
-   "{0F6689B491641155}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Sniper.et"
-  }
- }
- US5 {
-  components {
-   AIFormationComponent "{507E9DC12F541FE6}" {
-    DefaultFormation "line"
-   }
-   LL_GroupCallsign "{6AB52D6E5DCA5CB7}" {
-    m_iCompany 1
-    m_iPlatoon 0
-    m_iSquad 0
-   }
-  }
-  coords 3480.696 31.759 4398.878
-  angles 0 -142.647 0
-  m_aUnitPrefabSlots {
-   "{7FBD404F4FEE5FF2}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_KO.et"
-   "{7FBD404F4FEE5FF1}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_ZKO.et"
-   "{4B92BAC985CF4016}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_PUL.et"
-   "{FB02468254ABD81F}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_PomPul.et"
-   "{D9D9F572A11A56B8}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_TRUB.et"
-   "{524DA01F6293E865}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_GREN.et"
-   "{1F6817FAAB731DF0}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_STR.et"
-   "{E1CB513B8B9B08F5}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_KOM.et"
-   "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Crew.et"
-  }
- }
- US6 {
-  components {
-   AIFormationComponent "{507E9DC12F541FE6}" {
-    DefaultFormation "line"
-   }
-   LL_GroupCallsign "{6AB52D6E5DCA5CB7}" {
-    m_iCompany 1
-    m_iPlatoon 0
-    m_iSquad 1
-   }
-  }
-  coords 3526.49 27.094 4361.198
-  angles 0 -142.647 0
-  m_aUnitPrefabSlots {
-   "{7FBD404F4FEE5FF2}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_KO.et"
-   "{7FBD404F4FEE5FF1}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_ZKO.et"
-   "{4B92BAC985CF4016}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_PUL.et"
-   "{FB02468254ABD81F}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_PomPul.et"
-   "{D9D9F572A11A56B8}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_TRUB.et"
-   "{524DA01F6293E865}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_GREN.et"
-   "{1F6817FAAB731DF0}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_STR.et"
-   "{E1CB513B8B9B08F5}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_KOM.et"
-   "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Crew.et"
-  }
- }
- US7 {
-  components {
-   AIFormationComponent "{507E9DC12F541FE6}" {
-    DefaultFormation "line"
-   }
-   LL_GroupCallsign "{6AB52D6E5DCA5CB7}" {
-    m_iCompany 1
-    m_iPlatoon 0
-    m_iSquad 2
-   }
-  }
-  coords 3471.285 29.127 4358.407
-  angles 0 131.023 0
-  m_aUnitPrefabSlots {
-   "{7FBD404F4FEE5FF2}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_KO.et"
-   "{7FBD404F4FEE5FF1}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_ZKO.et"
-   "{4B92BAC985CF4016}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_PUL.et"
-   "{FB02468254ABD81F}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_PomPul.et"
-   "{D9D9F572A11A56B8}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_TRUB.et"
-   "{524DA01F6293E865}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_GREN.et"
-   "{E1CB513B8B9B08F5}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_KOM.et"
-   "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Crew.et"
-   "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Crew.et"
-  }
- }
  SpN {
   components {
    AIFormationComponent "{507E9DC12F541FE6}" {
@@ -240,6 +226,153 @@ $grp SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
    "{B3CAC7812219E786}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Grenadier.et"
    "{9828070A664F95BE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Riflman.et"
    "{0F0BBBB4E64F69E9}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Sniper.et"
+  }
+ }
+ US2 {
+  components {
+   AIFormationComponent "{507E9DC12F541FE6}" {
+    DefaultFormation "line"
+   }
+   LL_GroupCallsign "{6ACD4C4DFD3B3406}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 1
+   }
+  }
+  coords 3523.441 33.7 4459.849
+  angles 0 -46.745 0
+  m_aUnitPrefabSlots {
+   "{529A1E4B04B585FE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Squad Leader.et"
+   "{72B654D8C7BDDD3C}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Sergeant.et"
+   "{83CCDD83F7C0C7F6}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_MachineGunner.et"
+   "{47BB1B305A349D5E}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_AssistantMachineGunner.et"
+   "{D5A19143E04055C5}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_AntiTank.et"
+   "{B3CAC7812219E786}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Grenadier.et"
+   "{9828070A664F95BE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Riflman.et"
+   "{0F0BBBB4E64F69E9}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Sniper.et"
+  }
+ }
+ US3 {
+  components {
+   AIFormationComponent "{507E9DC12F541FE6}" {
+    DefaultFormation "line"
+   }
+   LL_GroupCallsign "{6ACD4C4DFD3B3406}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 2
+   }
+  }
+  coords 3502.881 32.759 4438.399
+  angles 0 -46.745 0
+  m_aUnitPrefabSlots {
+   "{529A1E4B04B585FE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Squad Leader.et"
+   "{72B654D8C7BDDD3C}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Sergeant.et"
+   "{83CCDD83F7C0C7F6}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_MachineGunner.et"
+   "{47BB1B305A349D5E}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_AssistantMachineGunner.et"
+   "{D5A19143E04055C5}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_AntiTank.et"
+   "{B3CAC7812219E786}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Grenadier.et"
+   "{9828070A664F95BE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Riflman.et"
+   "{0F0BBBB4E64F69E9}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Sniper.et"
+  }
+ }
+ US4 {
+  components {
+   AIFormationComponent "{507E9DC12F541FE6}" {
+    DefaultFormation "line"
+   }
+   LL_GroupCallsign "{6ACD4C4DFD3B3406}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 3
+   }
+  }
+  coords 3482.927 36.344 4416.618
+  angles 0 -46.745 0
+  m_aUnitPrefabSlots {
+   "{529A1E4B04B585FE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Squad Leader.et"
+   "{72B654D8C7BDDD3C}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Sergeant.et"
+   "{83CCDD83F7C0C7F6}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_MachineGunner.et"
+   "{47BB1B305A349D5E}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_AssistantMachineGunner.et"
+   "{D5A19143E04055C5}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_AntiTank.et"
+   "{B3CAC7812219E786}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Grenadier.et"
+   "{9828070A664F95BE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Riflman.et"
+   "{0F0BBBB4E64F69E9}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Sniper.et"
+  }
+ }
+ US5 {
+  components {
+   AIFormationComponent "{507E9DC12F541FE6}" {
+    DefaultFormation "line"
+   }
+   LL_GroupCallsign "{6ACD4C4DFD3B3406}" {
+    m_iCompany 1
+    m_iPlatoon 1
+    m_iSquad 0
+   }
+  }
+  coords 3480.569 31.657 4400.069
+  angles 0 -145.215 0
+  m_aUnitPrefabSlots {
+   "{529A1E4B04B585FE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Squad Leader.et"
+   "{72B654D8C7BDDD3C}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Sergeant.et"
+   "{83CCDD83F7C0C7F6}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_MachineGunner.et"
+   "{47BB1B305A349D5E}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_AssistantMachineGunner.et"
+   "{D5A19143E04055C5}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_AntiTank.et"
+   "{B3CAC7812219E786}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Grenadier.et"
+   "{9828070A664F95BE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Riflman.et"
+   "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Crew.et"
+   "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Crew.et"
+  }
+ }
+ US6 {
+  components {
+   AIFormationComponent "{507E9DC12F541FE6}" {
+    DefaultFormation "line"
+   }
+   LL_GroupCallsign "{6ACD4C4DFD3B3406}" {
+    m_iCompany 1
+    m_iPlatoon 1
+    m_iSquad 1
+   }
+  }
+  coords 3527.56 27.094 4360.783
+  angles 0 -140.455 0
+  m_aUnitPrefabSlots {
+   "{529A1E4B04B585FE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Squad Leader.et"
+   "{72B654D8C7BDDD3C}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Sergeant.et"
+   "{83CCDD83F7C0C7F6}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_MachineGunner.et"
+   "{47BB1B305A349D5E}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_AssistantMachineGunner.et"
+   "{D5A19143E04055C5}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_AntiTank.et"
+   "{B3CAC7812219E786}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Grenadier.et"
+   "{9828070A664F95BE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Riflman.et"
+   "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Crew.et"
+   "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Crew.et"
+  }
+ }
+ US7 {
+  components {
+   AIFormationComponent "{507E9DC12F541FE6}" {
+    DefaultFormation "line"
+   }
+   LL_GroupCallsign "{6ACD4C4DFD3B3406}" {
+    m_iCompany 1
+    m_iPlatoon 1
+    m_iSquad 2
+   }
+  }
+  coords 3472.083 29.145 4360.293
+  angles 0 129.207 0
+  m_aUnitPrefabSlots {
+   "{529A1E4B04B585FE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Squad Leader.et"
+   "{72B654D8C7BDDD3C}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Sergeant.et"
+   "{83CCDD83F7C0C7F6}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_MachineGunner.et"
+   "{47BB1B305A349D5E}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_AssistantMachineGunner.et"
+   "{D5A19143E04055C5}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_AntiTank.et"
+   "{B3CAC7812219E786}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Grenadier.et"
+   "{9828070A664F95BE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Riflman.et"
+   "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Crew.et"
+   "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Crew.et"
   }
  }
 }
@@ -519,7 +652,7 @@ $grp GenericEntity : "{EBBC859CCD94D96D}Prefabs/Props/EmptyStorages/USSR_AmmoBox
     }
    }
   }
-  coords 3480.378 32.25 4418.153
+  coords 3483.551 32.25 4421.64
   angles 0 -47.7 0
  }
  {
