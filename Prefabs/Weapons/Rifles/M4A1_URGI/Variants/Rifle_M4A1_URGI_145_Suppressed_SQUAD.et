@@ -1,0 +1,14 @@
+GenericEntity : "{9DBD06E8BB867A19}Prefabs/Weapons/Rifles/M4A1_URGI/Rifle_M4A1_URGI.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    AttachmentSlotComponent "{68556BF4CCC53CDF}" {
+     AttachmentSlot WCS_RailAttachmentSlot Optic {
+      Prefab "{456D43531EE22B8E}Prefabs/Weapons/Attachments/Optics/Collimators/EOTech_EXPS3_Unity/Collim_EOTech_EXPS3_G33_Unity_Base.et"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,6 +1,18 @@
 SCR_ChimeraCharacter : "{654FABBBFC25819D}Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Sapper_S.et" {
  ID "520EC961A090B1EE"
  components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Special forces sapper"
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{0C7B8B92FF6EBD93}Prefabs/Characters/HeadGear/Helmets/Helmet_Exfil/Variants/Helmet_Exfil_CoyoteBrown_Special_Forces_Rifleman.et"
+    }
+   }
+  }
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
     ItemsInitConfigurationItem "{66B725F1C30E504D}" {

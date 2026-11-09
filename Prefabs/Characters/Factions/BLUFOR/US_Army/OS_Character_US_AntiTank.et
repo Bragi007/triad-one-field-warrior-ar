@@ -1,0 +1,44 @@
+SCR_ChimeraCharacter : "{435EE38C54D2D8D3}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_BaseLoadout.et" {
+ ID "520EC961A090BBD5"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Enabled 0
+      }
+     }
+    }
+   }
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Anti tank"
+    IconSetName "EditableEntity_Character_Anti_Tank"
+    m_aAuthoredLabels {
+     GROUPSIZE_SMALL ENTITYTYPE_CHARACTER FACTION_US ROLE_ANTITANK
+    }
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{F2D7E5EED9C5F66C}Prefabs/Weapons/Rifles/M4A1/URG-I/Raiders/Rifle_M4A1_URGI_145_RIS_Raider_VCOG.et"
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFB7}" {
+   AttachType InventoryStorageSlot "{0C3DA650B52E127A}" {
+    Enabled 1
+    Prefab "{37F022D0CDC84C11}Prefabs/Weapons/Launchers/M72/Launcher_M72A3_Base.et"
+   }
+   WeaponTemplate "{37F022D0CDC84C11}Prefabs/Weapons/Launchers/M72/Launcher_M72A3_Base.et"
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6ACF6278244DB1C2}" {
+     PrefabsToSpawn {
+      "{510D91A66E248734}Prefabs/Items/Equipment/Radios/Radio_ANPRC152A_US.et"
+     }
+    }
+   }
+  }
+ }
+}

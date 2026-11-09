@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0C7B8B92FF6EBD93}Prefabs/Characters/HeadGear/Helmets/Helmet_Exfil/Variants/Helmet_Exfil_CoyoteBrown_Special_Forces_Rifleman.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

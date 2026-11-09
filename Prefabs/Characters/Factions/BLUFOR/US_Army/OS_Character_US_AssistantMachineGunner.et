@@ -1,0 +1,31 @@
+SCR_ChimeraCharacter : "{435EE38C54D2D8D3}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_BaseLoadout.et" {
+ ID "520EC961A090BBD5"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Assistant Gunner"
+    IconSetName "EditableEntity_Character_Ammo_Bearer"
+    m_aAuthoredLabels {
+     GROUPSIZE_SMALL ENTITYTYPE_CHARACTER FACTION_US ROLE_AMMOBEARER
+    }
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{F2D7E5EED9C5F66C}Prefabs/Weapons/Rifles/M4A1/URG-I/Raiders/Rifle_M4A1_URGI_145_RIS_Raider_VCOG.et"
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6ACF6278244DB1C2}" {
+     PrefabsToSpawn {
+      "{510D91A66E248734}Prefabs/Items/Equipment/Radios/Radio_ANPRC152A_US.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6AD2F1EAE6058115}" {
+     PrefabsToSpawn + {
+      "{A7750E16B6447322}Prefabs/Weapons/Magazines/762x51_M60_100rnd/Box_762x51_M60_100rnd_Ball_M80A1.et" "{A7750E16B6447322}Prefabs/Weapons/Magazines/762x51_M60_100rnd/Box_762x51_M60_100rnd_Ball_M80A1.et" "{6D4E16A1B382AAE1}Prefabs/Weapons/Magazines/762x51_M60_100rnd/Box_762x51_M60_100rnd_Tracer_M62.et"
+     }
+    }
+   }
+  }
+ }
+}

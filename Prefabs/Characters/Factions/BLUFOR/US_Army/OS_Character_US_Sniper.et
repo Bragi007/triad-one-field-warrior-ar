@@ -1,0 +1,79 @@
+SCR_ChimeraCharacter : "{435EE38C54D2D8D3}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_BaseLoadout.et" {
+ ID "520EC961A090BBD5"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Enabled 0
+      }
+     }
+    }
+   }
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Sniper"
+    IconSetName "EditableEntity_Character_Sharpshooter"
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{56CE827F9AD5880E}Prefabs/Weapons/Rifles/M40/Rifle_M40A5_Optic_PEQ.et"
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6ACF6278244DB1C2}" {
+     PrefabsToSpawn {
+      "{510D91A66E248734}Prefabs/Items/Equipment/Radios/Radio_ANPRC152A_US.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726C1419D5A8}" {
+     PrefabsToSpawn {
+      "{55C81522A7DB86AE}Prefabs/Weapons/Magazines/762x51_RHS_M40_5rnd/Magazine_762x51_M40_5rnd_AP_M61.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726F74873528}" {
+     PrefabsToSpawn {
+      "{55C81522A7DB86AE}Prefabs/Weapons/Magazines/762x51_RHS_M40_5rnd/Magazine_762x51_M40_5rnd_AP_M61.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726F17C5A8DE}" {
+     PrefabsToSpawn {
+      "{55C81522A7DB86AE}Prefabs/Weapons/Magazines/762x51_RHS_M40_5rnd/Magazine_762x51_M40_5rnd_AP_M61.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726F03E09AA8}" {
+     PrefabsToSpawn {
+      "{55C81522A7DB86AE}Prefabs/Weapons/Magazines/762x51_RHS_M40_5rnd/Magazine_762x51_M40_5rnd_AP_M61.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726FD0BB6222}" {
+     PrefabsToSpawn {
+      "{55C81522A7DB86AE}Prefabs/Weapons/Magazines/762x51_RHS_M40_5rnd/Magazine_762x51_M40_5rnd_AP_M61.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726F9DC41F3E}" {
+     PrefabsToSpawn {
+      "{55C81522A7DB86AE}Prefabs/Weapons/Magazines/762x51_RHS_M40_5rnd/Magazine_762x51_M40_5rnd_AP_M61.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726F89B3BEB1}" {
+     PrefabsToSpawn {
+      "{27D71DFA1A102C2A}Prefabs/Weapons/Magazines/762x51_RHS_M40_5rnd/Magazine_762x51_M40_5rnd_4Ball_1Tracer_M80A1_M62.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726E3E4EB3D9}" {
+     PrefabsToSpawn {
+      "{27D71DFA1A102C2A}Prefabs/Weapons/Magazines/762x51_RHS_M40_5rnd/Magazine_762x51_M40_5rnd_4Ball_1Tracer_M80A1_M62.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6AD2F1EAE6058115}" {
+     PrefabsToSpawn + {
+      "{55C81522A7DB86AE}Prefabs/Weapons/Magazines/762x51_RHS_M40_5rnd/Magazine_762x51_M40_5rnd_AP_M61.et" "{55C81522A7DB86AE}Prefabs/Weapons/Magazines/762x51_RHS_M40_5rnd/Magazine_762x51_M40_5rnd_AP_M61.et"
+     }
+    }
+   }
+  }
+ }
+}

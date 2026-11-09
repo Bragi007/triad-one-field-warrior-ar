@@ -200,7 +200,7 @@ $grp SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
    "{FB4F7D217E79B123}Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Sharpshooter_S SNAP.et"
   }
  }
- {
+ KS {
   components {
    AIFormationComponent "{507E9DC12F541FE6}" {
     DefaultFormation "line"
@@ -211,10 +211,35 @@ $grp SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
     m_iSquad 0
    }
   }
-  coords 3568.077 39.515 4508.444
+  coords 3566.585 39.885 4507.344
   angles 0 -36.415 0
   m_aUnitPrefabSlots {
    "{435EE38C54D2D8D3}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_BaseLoadout.et"
+   "{1BE0038F7B73726E}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_PlatoonDeputy.en.et"
+  }
+ }
+ US1 {
+  components {
+   AIFormationComponent "{507E9DC12F541FE6}" {
+    DefaultFormation "line"
+   }
+   LL_GroupCallsign "{6ACD4C4DFD3B3406}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 0
+   }
+  }
+  coords 3540.071 36.995 4478.092
+  angles 0 -46.745 0
+  m_aUnitPrefabSlots {
+   "{529A1E4B04B585FE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Squad Leader.et"
+   "{72B654D8C7BDDD3C}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Sergeant.et"
+   "{83CCDD83F7C0C7F6}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_MachineGunner.et"
+   "{47BB1B305A349D5E}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_AssistantMachineGunner.et"
+   "{D5A19143E04055C5}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_AntiTank.et"
+   "{B3CAC7812219E786}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Grenadier.et"
+   "{9828070A664F95BE}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Riflman.et"
+   "{0F0BBBB4E64F69E9}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_Sniper.et"
   }
  }
 }

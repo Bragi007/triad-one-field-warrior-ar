@@ -1,0 +1,67 @@
+SCR_ChimeraCharacter : "{435EE38C54D2D8D3}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_BaseLoadout.et" {
+ ID "520EC961A090BBD5"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Enabled 0
+      }
+     }
+    }
+   }
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Machine Gunner"
+    IconSetName "EditableEntity_Character_Machinegunner"
+    m_aAuthoredLabels {
+     GROUPSIZE_SMALL ENTITYTYPE_CHARACTER FACTION_US ROLE_MACHINEGUNNER
+    }
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{49746016A5758D0C}Prefabs/Weapons/MachineGuns/M60/MG_M60E4_EXPS3.et"
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6ACF6278244DB1C2}" {
+     PrefabsToSpawn {
+      "{510D91A66E248734}Prefabs/Items/Equipment/Radios/Radio_ANPRC152A_US.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726F74873528}" {
+     TargetStorage "Back/Backpack_Rush12_MC.et"
+     PrefabsToSpawn {
+      "{A7750E16B6447322}Prefabs/Weapons/Magazines/762x51_M60_100rnd/Box_762x51_M60_100rnd_Ball_M80A1.et" "{A7750E16B6447322}Prefabs/Weapons/Magazines/762x51_M60_100rnd/Box_762x51_M60_100rnd_Ball_M80A1.et" "{A7750E16B6447322}Prefabs/Weapons/Magazines/762x51_M60_100rnd/Box_762x51_M60_100rnd_Ball_M80A1.et" "{6D4E16A1B382AAE1}Prefabs/Weapons/Magazines/762x51_M60_100rnd/Box_762x51_M60_100rnd_Tracer_M62.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726F17C5A8DE}" {
+     PrefabsToSpawn {
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726F03E09AA8}" {
+     PrefabsToSpawn {
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726FD0BB6222}" {
+     PrefabsToSpawn {
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726F9DC41F3E}" {
+     PrefabsToSpawn {
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726F89B3BEB1}" {
+     PrefabsToSpawn {
+     }
+    }
+    ItemsInitConfigurationItem "{6ACF726E3E4EB3D9}" {
+     PrefabsToSpawn {
+     }
+    }
+   }
+  }
+ }
+}
