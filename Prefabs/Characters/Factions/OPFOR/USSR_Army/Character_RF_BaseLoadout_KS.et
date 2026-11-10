@@ -1,0 +1,115 @@
+SCR_ChimeraCharacter : "{5346CF7E39A65A6B}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Base.et" {
+ ID "520EC961A090BE1E"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Prefab "{243948B23D90BECB}Prefabs/Items/Equipment/Binoculars/Binoculars_B8/Binoculars_B8.et"
+      }
+      SCR_EquipmentStorageSlot WristwatchSlot {
+       Prefab "{6FD6C96121905202}Prefabs/Items/Equipment/Watches/Watch_Vostok.et"
+      }
+     }
+    }
+   }
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Командир взвода"
+    Icon "{EE0B4CDEA86FC24A}UI/Textures/DeployMenu/LoadoutIcons/LoadoutIcons.imageset"
+    IconSetName "EditableEntity_Character_SquadLeaderALT"
+    m_aAuthoredLabels + {
+     ROLE_LEADER
+    }
+   }
+  }
+  CharacterGrenadeSlotComponent "{520EA1D2F659CE6E}" {
+   WeaponTemplate "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+  }
+  CharacterGrenadeSlotComponent "{5A6CDA0CCF43068E}" {
+   WeaponTemplate "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{386FED89E5217838}Prefabs/Weapons/Rifles/AK74M/variants/Rifle_AK74M_b10m_b19n_npz_rail_perst_1p86.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{808C54B2F7DEB716}Prefabs/Characters/HeadGear/Helmets/Helmet_LShZ/WCS_Variants/Helmet_LShZ_LC_Balaclava_NVG_OD.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{03FF161D3AC1E1DF}Prefabs/Characters/Uniforms/VKPO/Field_Jacket_VKPO.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab "{FAECE2A4CCD7FB96}Prefabs/Characters/Vests/Vest_TV102/Vest_TV102_EMR.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{8EF93CC5575CFD4B}Prefabs/Characters/Uniforms/VKPO/Field_Pants_VKPO.et"
+    }
+    SCR_FeetLoadoutSlotInfo Boots {
+     Prefab "{A86A0980460A2D85}Prefabs/Characters/Footwear/Boots_Faradey_1085/Boots_Faradey_1085_Black.et"
+    }
+    LoadoutSlotInfo Back {
+     Prefab "{45DC01791EBE2349}Prefabs/Items/Equipment/Backpacks/backpack_Wartech_BB102/Backpack_Wartech_BB102_EMR.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{0C67EFBAC19FFF02}Prefabs/Characters/Vests/Vest_TV102/variants/Vest_TV102_rifleman_EMR_2.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6AD502454B87227D}" {
+     TargetStorage "Pants/Field_Pants_VKPO.et"
+     PrefabsToSpawn {
+      "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6AD50245954F0549}" {
+     TargetStorage "Vest/Vest_TV102_rifleman_EMR_2.et/radio/Pouch_UP111_radioClosed_EMR.et"
+     PrefabsToSpawn {
+      "{D52C46C73D3EC927}Prefabs/Items/Equipment/Radios/Radio_R187P1.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6AD5024A69737E40}" {
+     TargetStorage "Vest/Vest_TV102_rifleman_EMR_2.et/placard/pouch_tv115_EMR.et"
+     PrefabsToSpawn {
+      "{8EDF5143CF761927}Prefabs/Weapons/Magazines/545x39_AK74_6L23_30rnd/Magazine_545x39_AK74_6L23_30rnd_4AP_1Tracer_7N10_7T3.et" "{8EDF5143CF761927}Prefabs/Weapons/Magazines/545x39_AK74_6L23_30rnd/Magazine_545x39_AK74_6L23_30rnd_4AP_1Tracer_7N10_7T3.et" "{C069CD84E5CDCCA5}Prefabs/Weapons/Magazines/545x39_AK74_6L23_30rnd/Magazine_545x39_AK74_6L23_30rnd_AP_7N22.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6AD5024B71B0CFB5}" {
+     TargetStorage "Vest/Vest_TV102_rifleman_EMR_2.et/arsbelt/Pouch_ArsArma_magouch_morphed_OD.et"
+     PrefabsToSpawn {
+      "{C069CD84E5CDCCA5}Prefabs/Weapons/Magazines/545x39_AK74_6L23_30rnd/Magazine_545x39_AK74_6L23_30rnd_AP_7N22.et" "{C069CD84E5CDCCA5}Prefabs/Weapons/Magazines/545x39_AK74_6L23_30rnd/Magazine_545x39_AK74_6L23_30rnd_AP_7N22.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6AD5024B0E32076C}" {
+     TargetStorage "Vest/Vest_TV102_rifleman_EMR_2.et/arsbelt2/Pouch_ArsArma_magouch_morphed_OD.et"
+     PrefabsToSpawn {
+      "{C069CD84E5CDCCA5}Prefabs/Weapons/Magazines/545x39_AK74_6L23_30rnd/Magazine_545x39_AK74_6L23_30rnd_AP_7N22.et" "{C069CD84E5CDCCA5}Prefabs/Weapons/Magazines/545x39_AK74_6L23_30rnd/Magazine_545x39_AK74_6L23_30rnd_AP_7N22.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6AD5024BEEFD2363}" {
+     TargetStorage "Vest/Vest_TV102_rifleman_EMR_2.et/grenade/Pouch_GP106_RGD_Pouch_2_EMR.et"
+     PrefabsToSpawn {
+      "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et" "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6AD5024B99D28DFA}" {
+     TargetStorage "Vest/Vest_TV102_rifleman_EMR_2.et/grenade2/Pouch_GP106_RGD_Pouch_EMR.et"
+     PrefabsToSpawn {
+      "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6AD5024B87AE2C5C}" {
+     TargetStorage "Jacket/Field_Jacket_VKPO.et"
+     PrefabsToSpawn {
+      "{F849217AB3BA88BE}Prefabs/Items/Equipment/Maps/Map_Paper_01/PaperMap_01_folded_USSR.et" "{062E2F1D7F6739D6}Prefabs/Items/Equipment/Accessories/ETool_MPL50/ETool_MPL50_FreeRoamBuilding_Gadget.et" "{7CEF68E2BC68CE71}Prefabs/Items/Equipment/Compass/Compass_Adrianov.et"
+     }
+    }
+   }
+  }
+ }
+}

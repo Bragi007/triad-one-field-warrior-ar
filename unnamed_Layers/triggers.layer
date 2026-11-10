@@ -81,7 +81,7 @@ $grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss
    LL_TriggerCriticalLoss "{69BD22C250937F93}" {
     m_sMessage "Победа РФ НАТО понесли критические потери"
     m_sFactionKey "US"
-    m_iThreshold 7
+    m_iThreshold 5
    }
   }
   coords 668.21 19.563 2083.121
