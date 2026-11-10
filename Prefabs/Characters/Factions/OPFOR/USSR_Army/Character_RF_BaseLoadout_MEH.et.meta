@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{F74A587B6E4DA0A8}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_RF_BaseLoadout_MEH.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

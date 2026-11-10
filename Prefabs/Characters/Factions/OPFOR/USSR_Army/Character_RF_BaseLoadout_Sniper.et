@@ -1,0 +1,58 @@
+SCR_ChimeraCharacter : "{639D93B9A8053583}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_RF_BaseLoadout_KS.et" {
+ ID "520EC961A090BE1E"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Enabled 0
+      }
+     }
+    }
+   }
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Пехотный снайпер"
+    IconSetName "EditableEntity_Character_Sharpshooter"
+    m_aAuthoredLabels {
+     GROUPSIZE_SMALL ENTITYTYPE_CHARACTER FACTION_USSR ROLE_SHARPSHOOTER
+    }
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{F44A9C628408B6D0}Prefabs/Weapons/Rifles/SVD/Rifle_SVD_1P21.et"
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6AD50245954F0549}" {
+     PrefabsToSpawn {
+      "{0E9742111055A6C0}Prefabs/Items/Equipment/Radios/Radio_R187P1_RU.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6AD5024A69737E40}" {
+     PrefabsToSpawn {
+      "{2E6D527E5BB54924}Prefabs/Weapons/Magazines/762x54_SVD_10rnd/Magazine_762x54_SVD_10rnd_4AP_1Tracer_7N14_7T2.et" "{2E6D527E5BB54924}Prefabs/Weapons/Magazines/762x54_SVD_10rnd/Magazine_762x54_SVD_10rnd_4AP_1Tracer_7N14_7T2.et" "{2E6D527E5BB54924}Prefabs/Weapons/Magazines/762x54_SVD_10rnd/Magazine_762x54_SVD_10rnd_4AP_1Tracer_7N14_7T2.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6AD5024B71B0CFB5}" {
+     PrefabsToSpawn {
+      "{92F190249206CBB8}Prefabs/Weapons/Magazines/762x54_SVD_10rnd/Magazine_762x54_SVD_10rnd_API_7BZ3.et" "{92F190249206CBB8}Prefabs/Weapons/Magazines/762x54_SVD_10rnd/Magazine_762x54_SVD_10rnd_API_7BZ3.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6AD5024B0E32076C}" {
+     PrefabsToSpawn {
+      "{92F190249206CBB8}Prefabs/Weapons/Magazines/762x54_SVD_10rnd/Magazine_762x54_SVD_10rnd_API_7BZ3.et" "{92F190249206CBB8}Prefabs/Weapons/Magazines/762x54_SVD_10rnd/Magazine_762x54_SVD_10rnd_API_7BZ3.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6AD525563AD0B3C8}" {
+     TargetStorage "Back/Backpack_Wartech_BB102_EMR.et"
+     PrefabsToSpawn {
+      "{92F190249206CBB8}Prefabs/Weapons/Magazines/762x54_SVD_10rnd/Magazine_762x54_SVD_10rnd_API_7BZ3.et" "{92F190249206CBB8}Prefabs/Weapons/Magazines/762x54_SVD_10rnd/Magazine_762x54_SVD_10rnd_API_7BZ3.et" "{92F190249206CBB8}Prefabs/Weapons/Magazines/762x54_SVD_10rnd/Magazine_762x54_SVD_10rnd_API_7BZ3.et"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,35 @@
+SCR_ChimeraCharacter : "{639D93B9A8053583}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_RF_BaseLoadout_KS.et" {
+ ID "520EC961A090BE1E"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Enabled 0
+      }
+     }
+    }
+   }
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Механик-стрелок"
+    IconSetName "EditableEntity_Character_Crew"
+    m_aAuthoredLabels {
+     GROUPSIZE_SMALL ENTITYTYPE_CHARACTER FACTION_USSR ROLE_RIFLEMAN
+    }
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{B7648678CB91F871}Prefabs/Weapons/Rifles/AKS74UN/Rifle_AKS74UN_b18_b11u_b19_agr47_glcore.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Back {
+     Enabled 0
+    }
+   }
+  }
+ }
+}
