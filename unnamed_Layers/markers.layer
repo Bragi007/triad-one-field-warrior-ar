@@ -730,29 +730,14 @@ $grp PolylineShapeEntity : "{572E4151F14515AC}Prefabs/Map/LL_MapPolyZone.et" {
    ShapePoint "{6AC50257F042D15E}" {
     Position 1744.67 38.165 -2019.751
    }
-   ShapePoint "{6AC50257F3CD2762}" {
-    Position 1761.5 40.88 -2031.924
+   ShapePoint "{6AD6E1702DA4DB91}" {
+    Position 1738.948 50.86 -2096.698
    }
-   ShapePoint "{6AC50257F33B84BF}" {
-    Position 1794.832 48.75 -2047.044
+   ShapePoint "{6AD6E1702B4BABF7}" {
+    Position 1730.067 85.887 -2155.306
    }
-   ShapePoint "{6AC50257EDCC461F}" {
-    Position 1833.502 58.606 -2063.108
-   }
-   ShapePoint "{6AC50257EE42E562}" {
-    Position 1879.831 70.075 -2061.557
-   }
-   ShapePoint "{6AC50257E0AE41E0}" {
-    Position 1961.062 104.917 -2052.5
-   }
-   ShapePoint "{6AC502549C118661}" {
-    Position 1940.142 146.93 -2091.371
-   }
-   ShapePoint "{6AC502549F106BE0}" {
-    Position 1954.607 189.027 -2143.286
-   }
-   ShapePoint "{6AC50254904A04A5}" {
-    Position 2099.37 0 -2271.468
+   ShapePoint "{6AD6E170275D7082}" {
+    Position 1725.976 86.817 -2163.305
    }
   }
  }
