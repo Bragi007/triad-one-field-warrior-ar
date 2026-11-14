@@ -1,4 +1,4 @@
-PolylineShapeEntity RyssianBaseTriger {
+PolylineShapeEntity RussianBaseTriger {
  components {
   LL_StatZoneComponent "{6AD54B6FE4A73B51}" {
   }
@@ -58,6 +58,8 @@ GenericEntity BaseCapture : "{0966A23E54B971A6}Prefabs/Triggers/LL_Trigger_ZoneC
    m_sDefenderFaction "USSR"
    m_aFlagNames {
     "Flag1"
+    "Flag2"
+    "Flag3"
    }
    m_aConditions {
     LL_TriggerFactionCondition "{69BD22C0D8849EA6}" {
@@ -107,7 +109,9 @@ $grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et
  USSRSupremacy {
   components {
    LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
-    m_sMessage "Победа НАТО создано четырёхкратное преводсходство "
+    m_sMessage "Победа РФ создано четырёхкратное преводсходство "
+    m_sFactionKey "USSR"
+    m_sVersusFaction "US"
     m_fSupremacyRatio 4
    }
   }
@@ -116,23 +120,37 @@ $grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et
  USSupremacy {
   components {
    LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
-    m_sMessage "Победа РФ создано четырёхкратное превосходство "
-    m_sFactionKey "USSR"
-    m_sVersusFaction "US"
+    m_sMessage "Победа НАТО создано четырёхкратное превосходство "
     m_fSupremacyRatio 4
    }
   }
   coords 681.228 19.562 2093.049
  }
 }
-GenericEntity Flag1 : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
- components {
-  SlotManagerComponent "{55DAE04E55ECE7FA}" {
-   Slots {
-    EntitySlotInfo Flag {
+$grp GenericEntity : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
+ Flag1 {
+  components {
+   SlotManagerComponent "{55DAE04E55ECE7FA}" {
+    Slots {
+     EntitySlotInfo Flag {
+     }
     }
    }
   }
+  coords 693.342 30.047 2098.927
  }
- coords 660.918 39.999 2086.459
+ Flag2 {
+  components {
+   SlotManagerComponent "{55DAE04E55ECE7FA}" {
+    Slots {
+     EntitySlotInfo Flag {
+     }
+    }
+   }
+  }
+  coords 647.588 19.562 2128.058
+ }
+ Flag3 {
+  coords 660.818 40.016 2086.739
+ }
 }
