@@ -61,6 +61,8 @@ GenericEntity BaseCapture : "{0966A23E54B971A6}Prefabs/Triggers/LL_Trigger_ZoneC
     "Flag2"
     "Flag3"
    }
+   m_fStatPoints 20
+   m_fStatMaxPerPlayer 1
    m_aConditions {
     LL_TriggerFactionCondition "{69BD22C0D8849EA6}" {
      m_sFaction "US"
