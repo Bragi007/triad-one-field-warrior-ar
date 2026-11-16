@@ -1,0 +1,14 @@
+SCR_ChimeraCharacter : "{639D93B9A8053583}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_RF_BaseLoadout_KS.et" {
+ ID "520EC961A090BE1E"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Командир расчёта"
+    IconSetName "EditableEntity_Character_Leader_Squad"
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{DDF3A170E9C4EF54}Prefabs/Weapons/Rifles/AK74M/Variants/Rifle_AK74M_b10m_b19n_NPZ_Rail_perst_1p87.et"
+  }
+ }
+}

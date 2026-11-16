@@ -17,7 +17,7 @@ SCR_ChimeraCharacter : "{5346CF7E39A65A6B}Prefabs/Characters/Factions/OPFOR/USSR
   }
   SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
    m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
-    Name "Командир взвода"
+    Name "Командир взвода "
     Icon "{EE0B4CDEA86FC24A}UI/Textures/DeployMenu/LoadoutIcons/LoadoutIcons.imageset"
     IconSetName "EditableEntity_Character_SquadLeaderALT"
     m_aAuthoredLabels + {
@@ -32,7 +32,7 @@ SCR_ChimeraCharacter : "{5346CF7E39A65A6B}Prefabs/Characters/Factions/OPFOR/USSR
    WeaponTemplate "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
   }
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
-   WeaponTemplate "{386FED89E5217838}Prefabs/Weapons/Rifles/AK74M/variants/Rifle_AK74M_b10m_b19n_npz_rail_perst_1p86.et"
+   WeaponTemplate "{386FED89E5217839}Prefabs/Weapons/Rifles/AK74M/Variants/Rifle_AK74M_b10m_b19n_NPZ_Rail_perst_1p86.et"
   }
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
@@ -70,7 +70,7 @@ SCR_ChimeraCharacter : "{5346CF7E39A65A6B}Prefabs/Characters/Factions/OPFOR/USSR
     ItemsInitConfigurationItem "{6AD50245954F0549}" {
      TargetStorage "Vest/Vest_TV102_rifleman_EMR_2.et/radio/Pouch_UP111_radioClosed_EMR.et"
      PrefabsToSpawn {
-      "{D52C46C73D3EC927}Prefabs/Items/Equipment/Radios/Radio_R187P1.et"
+      "{B343AB76B0725657}Prefabs/Items/Equipment/Radios/Radio_R187P1_OLD.et"
      }
     }
     ItemsInitConfigurationItem "{6AD5024A69737E40}" {
