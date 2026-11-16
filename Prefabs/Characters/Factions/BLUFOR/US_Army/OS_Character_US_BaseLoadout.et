@@ -18,7 +18,7 @@ SCR_ChimeraCharacter : "{836E7E39AAC5888B}Prefabs/Characters/Factions/BLUFOR/US_
   SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
    m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
     Name "Platoon Leader"
-    IconSetName "EditableEntity_Character_Officer"
+    IconSetName "EditableEntity_Character_SquadLeaderALT"
     m_aAuthoredLabels + {
      ROLE_LEADER
     }

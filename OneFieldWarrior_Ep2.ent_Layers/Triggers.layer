@@ -1,0 +1,54 @@
+PolylineShapeEntity trigger {
+ coords 3580.415 51.125 3653.697
+ Points {
+  ShapePoint "{6AE14442A56CDA5D}" {
+   Position 0 0 0
+  }
+  ShapePoint "{6AE14442A5632D78}" {
+   Position 5 -0.066 0
+  }
+  ShapePoint "{6AE14442A73CFC3E}" {
+   Position 90.581 1.331 1.464
+  }
+  ShapePoint "{6AE14442A13727FE}" {
+   Position 88.913 5.288 56.805
+  }
+  ShapePoint "{6AE14442A3B16517}" {
+   Position -1.849 5.353 58.653
+  }
+  ShapePoint "{6AE144429DC89188}" {
+   Position -0.113 0.001 -0.183
+  }
+ }
+ IsClosed 1
+}
+GenericEntity Ammo1 : "{5BFC630B262321ED}Prefabs/Props/Military/SupplyBox/SupplyCrate/SupplyCrate_01/AmmoCrate_Vehicle.et" {
+ components {
+  SCR_DamageManagerComponent "{5624A88D86EFE8BA}" {
+   "Additional hit zones" {
+    SCR_HitZone Default {
+     BaseDamageMultiplier 1
+     DamageReduction 0
+     "Kinetic multiplier" 1
+     "Fragmentation multiplier" 1
+     "Explosive multiplier" 1
+    }
+   }
+  }
+ }
+ coords 3636.933 47.96 3680.503
+}
+GenericEntity : "{C30939E43230ED0F}Prefabs/Triggers/LL_Trigger_Destroy.et" {
+ components {
+  LL_TriggerDestroy "{69BD22C391CCC3CE}" {
+   m_sMessage "Победа РФ, все ящики уничтожены "
+   m_aTargets {
+    LL_TriggerDestroyTarget "{6AE1444381BC5FB5}" {
+     m_sEntityName "Ammo1"
+     m_sDisplayName "Ящик с боепрепасами "
+    }
+   }
+  }
+ }
+ coords 3610.033 51.062 3649.35
+}

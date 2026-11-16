@@ -1,0 +1,507 @@
+$grp PolylineShapeEntity : "{572E4151F14515AC}Prefabs/Map/LL_MapPolyZone.et" {
+ Zone {
+  components {
+   LL_MapZoneComponent "{699CA7457093C9DF}" {
+    m_OutlineColor 0.5 0 0 1
+    m_fOutlineWidth 10
+   }
+  }
+  coords 3201.62 17.134 4359.312
+  Points {
+   ShapePoint "{6AE1445C9561F24F}" {
+    Position -120.616 -8.968 165.309
+   }
+   ShapePoint "{6AE1445C941BF01C}" {
+    Position -120.956 -9.945 130.771
+   }
+   ShapePoint "{6AE1445C91E73690}" {
+    Position -118.599 -10.129 96.076
+   }
+   ShapePoint "{6AE1445C900339B9}" {
+    Position -118.051 -10.443 60.246
+   }
+   ShapePoint "{6AE1445C920A1C0C}" {
+    Position -119.445 -10.407 27.474
+   }
+   ShapePoint "{6AE1445C8CEF562A}" {
+    Position -125.522 -10.171 -57.272
+   }
+   ShapePoint "{6AE1445C8F6222FC}" {
+    Position -129.465 -9.894 -142.27
+   }
+   ShapePoint "{6AE1445C89E9033A}" {
+    Position -137.538 -10.161 -163.048
+   }
+   ShapePoint "{6AE1445C88703B46}" {
+    Position -154.036 -9.514 -197.254
+   }
+   ShapePoint "{6AE1445C8ADAD302}" {
+    Position -173.259 -9.707 -230.081
+   }
+   ShapePoint "{6AE1445C859CEFFF}" {
+    Position -204.881 -9.465 -283.948
+   }
+   ShapePoint "{6AE1445C87F7C966}" {
+    Position -219.187 -8.424 -323.709
+   }
+   ShapePoint "{6AE1445C81DB2667}" {
+    Position -234.21 -5.622 -350.774
+   }
+   ShapePoint "{6AE1445C802B8856}" {
+    Position -243.451 5.677 -383.895
+   }
+   ShapePoint "{6AE1445D7DCFF813}" {
+    Position -275.275 4.661 -416.228
+   }
+   ShapePoint "{6AE1445D7CC22045}" {
+    Position -308.992 3.108 -476.33
+   }
+   ShapePoint "{6AE1445D7FC44FC3}" {
+    Position -343.908 3.729 -541.459
+   }
+   ShapePoint "{6AE1445D7EC1C418}" {
+    Position -384.408 8.962 -607.309
+   }
+   ShapePoint "{6AE1445D79493E8B}" {
+    Position -442.802 10.824 -674.698
+   }
+   ShapePoint "{6AE1445D6824392E}" {
+    Position -468.901 11.742 -702.449
+   }
+   ShapePoint "{6AE1445D6B1FDAFB}" {
+    Position -460.085 12.909 -712.489
+   }
+   ShapePoint "{6AE1445D654B1562}" {
+    Position -496.471 12.999 -730.718
+   }
+   ShapePoint "{6AE1445D674B18D5}" {
+    Position -550.485 9.463 -774.527
+   }
+   ShapePoint "{6AE1445D663567C1}" {
+    Position -579.985 29.748 -801.21
+   }
+   ShapePoint "{6AE1445D6104E394}" {
+    Position -627.434 25.193 -852.001
+   }
+   ShapePoint "{6AE1445D601C570D}" {
+    Position -690.982 29.8 -927.234
+   }
+   ShapePoint "{6AE1445D637B0D4E}" {
+    Position -761.571 30.878 -1010.543
+   }
+   ShapePoint "{6AE1445D5D36A41A}" {
+    Position -821.943 8.545 -1052.248
+   }
+   ShapePoint "{6AE1445D5C3D35F6}" {
+    Position -878.548 -6.944 -1069.171
+   }
+   ShapePoint "{6AE1445D5F17C35A}" {
+    Position -936.683 -7.475 -1096.729
+   }
+   ShapePoint "{6AE1445D5939BD3A}" {
+    Position -900.737 17.601 -1157.848
+   }
+   ShapePoint "{6AE1445D5BA64B8D}" {
+    Position -902.761 18.648 -1167.969
+   }
+   ShapePoint "{6AE1445D52F28FA1}" {
+    Position -912.259 17.792 -1176.544
+   }
+   ShapePoint "{6AE1445D4CBEBA95}" {
+    Position -958.589 5.861 -1176.539
+   }
+   ShapePoint "{6AE1445D4E4A0097}" {
+    Position -981.65 -1.191 -1172.04
+   }
+   ShapePoint "{6AE1445D49E7C8C3}" {
+    Position -986.747 -2.38 -1158.641
+   }
+   ShapePoint "{6AE1445D4BD238DC}" {
+    Position -996.793 -3.245 -1134.219
+   }
+   ShapePoint "{6AE1445D4BA40478}" {
+    Position -1014.382 -3.228 -1122.015
+   }
+   ShapePoint "{6AE1445D4A72AA31}" {
+    Position -1072.279 -2.592 -1097.446
+   }
+   ShapePoint "{6AE1445D453968B7}" {
+    Position -1093.428 -2.387 -1096.924
+   }
+   ShapePoint "{6AE1445D44542FD5}" {
+    Position -1119.717 -2.164 -1105.983
+   }
+   ShapePoint "{6AE1445D46B6C205}" {
+    Position -1311.103 -1.757 -1190.812
+   }
+   ShapePoint "{6AE1445D404BB439}" {
+    Position -1331.719 -1.79 -1202.695
+   }
+   ShapePoint "{6AE1445D43F8D30F}" {
+    Position -1358.796 -1.79 -1226.967
+   }
+   ShapePoint "{6AE1445D4290D279}" {
+    Position -1391.629 -1.634 -1273.153
+   }
+   ShapePoint "{6AE1445D3DE01E55}" {
+    Position -1408.596 -1.571 -1314.73
+   }
+   ShapePoint "{6AE1445D3CE4AE4A}" {
+    Position -1410.303 -1.571 -1361.935
+   }
+   ShapePoint "{6AE1445D3FAE68B7}" {
+    Position -1411.06 -1.166 -1447.244
+   }
+   ShapePoint "{6AE1445D3BB4EFC1}" {
+    Position -1415.427 0.615 -1492.422
+   }
+   ShapePoint "{6AE1445D35FF8E44}" {
+    Position -1417.868 1.616 -1500.595
+   }
+   ShapePoint "{6AE1445D3544A735}" {
+    Position -1411.109 2.659 -1506.736
+   }
+   ShapePoint "{6AE1445D34BBA3B8}" {
+    Position -1383.966 4.845 -1514.532
+   }
+   ShapePoint "{6AE1445D3670D723}" {
+    Position -1229.684 9.744 -1525.191
+   }
+   ShapePoint "{6AE1445D3037EE06}" {
+    Position -1224.678 9.741 -1527.831
+   }
+   ShapePoint "{6AE1445D335A01D6}" {
+    Position -1238.35 13.291 -1592.728
+   }
+   ShapePoint "{6AE1445D327DCBCC}" {
+    Position -1199.168 12.422 -1595.337
+   }
+   ShapePoint "{6AE1445D2CF03BAF}" {
+    Position -1108.948 12.712 -1604.086
+   }
+   ShapePoint "{6AE1445D2FA07692}" {
+    Position -1092.788 14.567 -1611.368
+   }
+   ShapePoint "{6AE1445D2ECACFE9}" {
+    Position -1041.956 21.051 -1650.013
+   }
+   ShapePoint "{6AE1445D29F24E7C}" {
+    Position -984.267 33.35 -1699.516
+   }
+   ShapePoint "{6AE1445D28EC6B4E}" {
+    Position -948.286 39.384 -1729.195
+   }
+   ShapePoint "{6AE1445D2B46F4B7}" {
+    Position -939.433 39.964 -1743.141
+   }
+   ShapePoint "{6AE1445D2A309D14}" {
+    Position -879.71 40.231 -1789.646
+   }
+   ShapePoint "{6AE1445D240C53E8}" {
+    Position -845.72 36.864 -1812.867
+   }
+   ShapePoint "{6AE1445D238783F3}" {
+    Position -810.587 33.463 -1840.066
+   }
+   ShapePoint "{6AE1445D22EBB741}" {
+    Position -765.243 39.372 -1872.487
+   }
+   ShapePoint "{6AE1445D1D783AB4}" {
+    Position -720.244 45.585 -1908.117
+   }
+   ShapePoint "{6AE1445D1F97DA0B}" {
+    Position -672.4 48.951 -1950.826
+   }
+   ShapePoint "{6AE1445D1F13E7F9}" {
+    Position -636.075 50.764 -1979.642
+   }
+   ShapePoint "{6AE1445D19B680E9}" {
+    Position -587.173 49.922 -2020.471
+   }
+   ShapePoint "{6AE1445D17E4F9B2}" {
+    Position -479.76 38.46 -2112.51
+   }
+   ShapePoint "{6AE1445D118EDCAB}" {
+    Position -394.416 29.086 -2182.119
+   }
+   ShapePoint "{6AE1445D12A9FF89}" {
+    Position -323.064 39.719 -2236.353
+   }
+   ShapePoint "{6AE1445D0D783A59}" {
+    Position -252.553 43.955 -2290.047
+   }
+   ShapePoint "{6AE1445D0C2AB49D}" {
+    Position -198.897 53.103 -2334.788
+   }
+   ShapePoint "{6AE1445D0B86F6FF}" {
+    Position -183.035 47.421 -2286.991
+   }
+   ShapePoint "{6AE1445D0A4B52CE}" {
+    Position -162.795 39.423 -2247.067
+   }
+   ShapePoint "{6AE1445D05BCD8A8}" {
+    Position -133.263 39.46 -2216.661
+   }
+   ShapePoint "{6AE1445D0438A0C0}" {
+    Position -56.136 40.519 -2129.011
+   }
+   ShapePoint "{6AE1445D02427612}" {
+    Position -18.005 47.035 -2083.994
+   }
+   ShapePoint "{6AE1445DFDAA99B2}" {
+    Position 47.295 44.192 -2014.724
+   }
+   ShapePoint "{6AE1445DFCBA5064}" {
+    Position 87.965 43.128 -1973.976
+   }
+   ShapePoint "{6AE1445DFF86DB39}" {
+    Position 136.055 48.16 -1912.393
+   }
+   ShapePoint "{6AE1445DF8583753}" {
+    Position 164.077 44.602 -1880.013
+   }
+   ShapePoint "{6AE1445DFB59D076}" {
+    Position 201.643 40.615 -1839.856
+   }
+   ShapePoint "{6AE1445DFA56FF9D}" {
+    Position 265.675 30.272 -1773.917
+   }
+   ShapePoint "{6AE1445DF477375C}" {
+    Position 317.599 31.075 -1729.965
+   }
+   ShapePoint "{6AE1445DF09ECE9D}" {
+    Position 321.991 31.055 -1730.982
+   }
+   ShapePoint "{6AE1445DF062C665}" {
+    Position 328.204 30.804 -1729.81
+   }
+   ShapePoint "{6AE1445DF3C5A175}" {
+    Position 335.562 30.916 -1723.312
+   }
+   ShapePoint "{6AE1445DF268B549}" {
+    Position 351.718 32.026 -1702.855
+   }
+   ShapePoint "{6AE1445DED7C67B3}" {
+    Position 361.966 32.733 -1687.882
+   }
+   ShapePoint "{6AE1445DECCEAFA5}" {
+    Position 372.37 33.765 -1677.923
+   }
+   ShapePoint "{6AE1445DEF9BF8B3}" {
+    Position 392.361 36.094 -1663.095
+   }
+   ShapePoint "{6AE1445DEF31BB5A}" {
+    Position 408.008 38.137 -1653.326
+   }
+   ShapePoint "{6AE1445DE9F68DB9}" {
+    Position 422.189 40.559 -1644.691
+   }
+   ShapePoint "{6AE1445DE97C06A5}" {
+    Position 437.152 44.095 -1643.174
+   }
+   ShapePoint "{6AE1445DE828DE3B}" {
+    Position 471.997 51 -1643.379
+   }
+   ShapePoint "{6AE1445DE504B161}" {
+    Position 488.993 54.015 -1645.459
+   }
+   ShapePoint "{6AE1445DE4935582}" {
+    Position 502.812 57.414 -1644.083
+   }
+   ShapePoint "{6AE1445DE416AD91}" {
+    Position 527.436 63.598 -1640.275
+   }
+   ShapePoint "{6AE1445DE6C72523}" {
+    Position 540.99 66.403 -1638.884
+   }
+   ShapePoint "{6AE1445DE6A39978}" {
+    Position 554.425 69.088 -1638.536
+   }
+   ShapePoint "{6AE1445DE639305B}" {
+    Position 572.599 73.397 -1634.929
+   }
+   ShapePoint "{6AE1445DE0D3D2BE}" {
+    Position 599.863 78.59 -1627.837
+   }
+   ShapePoint "{6AE1445DE02EFA8F}" {
+    Position 632.826 82.575 -1618.035
+   }
+   ShapePoint "{6AE1445DE2DBD3D2}" {
+    Position 652.474 85.16 -1611.202
+   }
+   ShapePoint "{6AE1445DE275BFC8}" {
+    Position 671.285 87.563 -1608.427
+   }
+   ShapePoint "{6AE1445DDD630143}" {
+    Position 683.288 90.14 -1608.448
+   }
+   ShapePoint "{6AE1445DDC9DCC94}" {
+    Position 690.065 91.709 -1617.446
+   }
+   ShapePoint "{6AE1445DDC255722}" {
+    Position 698.404 92.366 -1631.268
+   }
+   ShapePoint "{6AE1445DDE80B582}" {
+    Position 723.547 96.771 -1658.252
+   }
+   ShapePoint "{6AE1445DD9950EDD}" {
+    Position 727.717 95.757 -1665.005
+   }
+   ShapePoint "{6AE1445DD9676B65}" {
+    Position 729.719 93.746 -1677.421
+   }
+   ShapePoint "{6AE1445DD8F106A6}" {
+    Position 732.31 92.385 -1691.594
+   }
+   ShapePoint "{6AE1445DD842BF9D}" {
+    Position 738.359 92.358 -1706.07
+   }
+   ShapePoint "{6AE1445DDB0686AB}" {
+    Position 748.815 93.494 -1721.469
+   }
+   ShapePoint "{6AE1445DDA964FC8}" {
+    Position 762.863 95.139 -1735.22
+   }
+   ShapePoint "{6AE1445DD580DF47}" {
+    Position 774.03 96.892 -1748.786
+   }
+   ShapePoint "{6AE1445DD53E71C4}" {
+    Position 788.271 99.224 -1763.212
+   }
+   ShapePoint "{6AE1445DD77318B9}" {
+    Position 802.122 102.331 -1780.973
+   }
+   ShapePoint "{6AE1445DD676CDB2}" {
+    Position 814.68 105.67 -1799.021
+   }
+   ShapePoint "{6AE1445DD19F3C35}" {
+    Position 823.426 108.617 -1815.285
+   }
+   ShapePoint "{6AE1445DD0EC403E}" {
+    Position 832.781 111.491 -1830.901
+   }
+   ShapePoint "{6AE1445DD048311F}" {
+    Position 841.807 114.363 -1847.141
+   }
+   ShapePoint "{6AE1445DD3125251}" {
+    Position 850.301 116.664 -1859.909
+   }
+   ShapePoint "{6AE1445DD2E12415}" {
+    Position 855.862 119.434 -1876.159
+   }
+   ShapePoint "{6AE1445DAEDEC4EA}" {
+    Position 859.405 121.692 -1888.627
+   }
+   ShapePoint "{6AE1445DAE4C0C7E}" {
+    Position 864.713 125.301 -1907.694
+   }
+   ShapePoint "{6AE1445DA9A76E7F}" {
+    Position 872.336 128.68 -1921.843
+   }
+   ShapePoint "{6AE1445DA9086709}" {
+    Position 883.074 133.372 -1938.898
+   }
+   ShapePoint "{6AE1445DA80ECC96}" {
+    Position 895.403 136.151 -1948.145
+   }
+   ShapePoint "{6AE1445DAB921B27}" {
+    Position 916.426 137.677 -1962.191
+   }
+   ShapePoint "{6AE1445DAAE740DC}" {
+    Position 948.879 141.282 -1985.083
+   }
+   ShapePoint "{6AE1445DAA455EB1}" {
+    Position 967.413 143.938 -1996.444
+   }
+   ShapePoint "{6AE1445DA52970EF}" {
+    Position 983.856 144.864 -2008.038
+   }
+   ShapePoint "{6AE1445DA4B635BF}" {
+    Position 1000.965 144.302 -2022.849
+   }
+   ShapePoint "{6AE1445DA401C9BD}" {
+    Position 1022.73 143.518 -2041.304
+   }
+   ShapePoint "{6AE1445DA716A97B}" {
+    Position 1048.212 143.669 -2060.228
+   }
+   ShapePoint "{6AE1445DA6F705E9}" {
+    Position 1065.272 145.067 -2073.346
+   }
+   ShapePoint "{6AE1445DA1CDFE6A}" {
+    Position 1077.014 146.308 -2087.796
+   }
+   ShapePoint "{6AE1445DA1A37270}" {
+    Position 1079.902 146.161 -2097.041
+   }
+   ShapePoint "{6AE1445DA060455E}" {
+    Position 1087.22 144.526 -2106.824
+   }
+   ShapePoint "{6AE1445DA3E01677}" {
+    Position 1102.643 141.735 -2115.678
+   }
+   ShapePoint "{6AE1445D9DE16CF3}" {
+    Position 1118.263 140.482 -2124.048
+   }
+   ShapePoint "{6AE1445D9D711815}" {
+    Position 1126.305 140.334 -2131.195
+   }
+   ShapePoint "{6AE1445D9F418F6D}" {
+    Position 1144.13 143.612 -2137.188
+   }
+   ShapePoint "{6AE1445D9E3EEABF}" {
+    Position 1176.341 149.499 -2135.244
+   }
+   ShapePoint "{6AE1445D998DD5DD}" {
+    Position 1207.23 144.088 -2129.27
+   }
+   ShapePoint "{6AE1445D98C95858}" {
+    Position 1250.812 134.445 -2127.785
+   }
+   ShapePoint "{6AE1445D985AF3AF}" {
+    Position 1275.847 135.501 -2128.139
+   }
+   ShapePoint "{6AE1445D974E4AF0}" {
+    Position 1299.528 142.985 -2138.281
+   }
+   ShapePoint "{6AE1445D96C231A4}" {
+    Position 1334.864 185.992 -2146.23
+   }
+   ShapePoint "{6AE1445D96611DAE}" {
+    Position 1354.316 219.425 -2147.024
+   }
+   ShapePoint "{6AE1445D935B092A}" {
+    Position 1373.961 226.539 -2152.473
+   }
+  }
+ }
+ Triger {
+  components {
+   LL_MapZoneComponent "{699CA7457093C9DF}" {
+    m_FillColor 0.502 0 0 1
+    m_fOutlineWidth 7
+   }
+  }
+  coords 3575.267 62.271 3728.618
+  Points {
+   ShapePoint "{6AE144423A5F85D5}" {
+    Position 5.417 -11.146 -74.719
+   }
+   ShapePoint "{6AE1444237CAB6BA}" {
+    Position 94.812 -9.907 -73.806
+   }
+   ShapePoint "{6AE14442304995F5}" {
+    Position 94.559 -5.847 -18.4
+   }
+   ShapePoint "{6AE144422CD98E5C}" {
+    Position 10.123 -6.472 -16.668
+   }
+   ShapePoint "{6AE144422839EAA4}" {
+    Position 4.656 -5.904 -16.117
+   }
+   ShapePoint "{6AE144422AEDEA22}" {
+    Position 5.169 -11.324 -74.503
+   }
+  }
+ }
+}
