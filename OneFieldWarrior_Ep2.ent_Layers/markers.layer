@@ -475,32 +475,51 @@ $grp PolylineShapeEntity : "{572E4151F14515AC}Prefabs/Map/LL_MapPolyZone.et" {
    }
   }
  }
- Triger {
+ triger {
   components {
    LL_MapZoneComponent "{699CA7457093C9DF}" {
     m_FillColor 0.502 0 0 1
+    m_OutlineColor 0.502 0 0 1
     m_fOutlineWidth 7
    }
   }
-  coords 3575.267 62.271 3728.618
+  coords 3648.446 57.773 3722.385
   Points {
-   ShapePoint "{6AE144423A5F85D5}" {
-    Position 5.417 -11.146 -74.719
+   ShapePoint "{6AE305068EE86510}" {
+    Position 24.544 -6.023 -93.763
    }
-   ShapePoint "{6AE1444237CAB6BA}" {
-    Position 94.812 -9.907 -73.806
+   ShapePoint "{6AE3050689D9EE70}" {
+    Position 20.925 -5.491 -67.962
    }
-   ShapePoint "{6AE14442304995F5}" {
-    Position 94.559 -5.847 -18.4
+   ShapePoint "{6AE30506891FC8E3}" {
+    Position 22.03 -0.505 -7.677
    }
-   ShapePoint "{6AE144422CD98E5C}" {
-    Position 10.123 -6.472 -16.668
+   ShapePoint "{6AE305068B6C422B}" {
+    Position -91.229 -0.427 -11.819
    }
-   ShapePoint "{6AE144422839EAA4}" {
-    Position 4.656 -5.904 -16.117
+   ShapePoint "{6AE30506860F8FBC}" {
+    Position -90.001 -6.023 -137.708
    }
-   ShapePoint "{6AE144422AEDEA22}" {
-    Position 5.169 -11.324 -74.503
+   ShapePoint "{6AE305068182472C}" {
+    Position -88.398 -6.055 -143.807
+   }
+   ShapePoint "{6AE3050681002108}" {
+    Position -83.484 -6.19 -150.115
+   }
+   ShapePoint "{6AE3050680A164A8}" {
+    Position -70.676 -6.321 -153.485
+   }
+   ShapePoint "{6AE305017D1E28CE}" {
+    Position 84.842 -5.377 -168.97
+   }
+   ShapePoint "{6AE3050179030107}" {
+    Position 117.31 -3.541 -104.454
+   }
+   ShapePoint "{6AE3050172B3FDD8}" {
+    Position 86.516 -3.715 -96.002
+   }
+   ShapePoint "{6AE305016C4FC3E4}" {
+    Position 23.461 -6.022 -93.551
    }
   }
  }

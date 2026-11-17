@@ -501,13 +501,13 @@ $grp GenericEntity : "{EBBC859CCD94D96D}Prefabs/Props/EmptyStorages/USSR_AmmoBox
       SlotTemplate InventoryStorageSlot Podr {
        Prefab "{97064F8597F2D7BF}Prefabs/Weapons/Explosives/DemoBlock_TSh400g/DemoBlock_TSh400g.et"
       }
-      NumSlots 25
+      NumSlots 10
      }
      MultiSlotConfiguration "{6AE0EE3196B66FDA}" {
       SlotTemplate InventoryStorageSlot Wzr {
        Prefab "{ED488C938EC4482F}Prefabs/Items/Equipment/Detonators/BlastingMachine_M34/BlastingMachine_M34_USSR.et"
       }
-      NumSlots 8
+      NumSlots 3
      }
     }
    }
@@ -621,13 +621,13 @@ $grp GenericEntity : "{EBBC859CCD94D96D}Prefabs/Props/EmptyStorages/USSR_AmmoBox
       SlotTemplate InventoryStorageSlot Podr {
        Prefab "{97064F8597F2D7BF}Prefabs/Weapons/Explosives/DemoBlock_TSh400g/DemoBlock_TSh400g.et"
       }
-      NumSlots 25
+      NumSlots 10
      }
      MultiSlotConfiguration "{6AE0EE3196B66FDA}" {
       SlotTemplate InventoryStorageSlot Wzr {
        Prefab "{ED488C938EC4482F}Prefabs/Items/Equipment/Detonators/BlastingMachine_M34/BlastingMachine_M34_USSR.et"
       }
-      NumSlots 8
+      NumSlots 3
      }
     }
    }
@@ -695,13 +695,13 @@ $grp GenericEntity : "{EBBC859CCD94D96D}Prefabs/Props/EmptyStorages/USSR_AmmoBox
       SlotTemplate InventoryStorageSlot Podr {
        Prefab "{97064F8597F2D7BF}Prefabs/Weapons/Explosives/DemoBlock_TSh400g/DemoBlock_TSh400g.et"
       }
-      NumSlots 25
+      NumSlots 10
      }
      MultiSlotConfiguration "{6AE0EE3196B66FDA}" {
       SlotTemplate InventoryStorageSlot Wzr {
        Prefab "{ED488C938EC4482F}Prefabs/Items/Equipment/Detonators/BlastingMachine_M34/BlastingMachine_M34_USSR.et"
       }
-      NumSlots 8
+      NumSlots 3
      }
     }
    }
@@ -769,13 +769,13 @@ $grp GenericEntity : "{EBBC859CCD94D96D}Prefabs/Props/EmptyStorages/USSR_AmmoBox
       SlotTemplate InventoryStorageSlot Podr {
        Prefab "{97064F8597F2D7BF}Prefabs/Weapons/Explosives/DemoBlock_TSh400g/DemoBlock_TSh400g.et"
       }
-      NumSlots 25
+      NumSlots 10
      }
      MultiSlotConfiguration "{6AE0EE3196B66FDA}" {
       SlotTemplate InventoryStorageSlot Wzr {
        Prefab "{ED488C938EC4482F}Prefabs/Items/Equipment/Detonators/BlastingMachine_M34/BlastingMachine_M34_USSR.et"
       }
-      NumSlots 8
+      NumSlots 3
      }
     }
    }
@@ -843,13 +843,13 @@ $grp GenericEntity : "{EBBC859CCD94D96D}Prefabs/Props/EmptyStorages/USSR_AmmoBox
       SlotTemplate InventoryStorageSlot Podr {
        Prefab "{97064F8597F2D7BF}Prefabs/Weapons/Explosives/DemoBlock_TSh400g/DemoBlock_TSh400g.et"
       }
-      NumSlots 25
+      NumSlots 10
      }
      MultiSlotConfiguration "{6AE0EE3196B66FDA}" {
       SlotTemplate InventoryStorageSlot Wzr {
        Prefab "{ED488C938EC4482F}Prefabs/Items/Equipment/Detonators/BlastingMachine_M34/BlastingMachine_M34_USSR.et"
       }
-      NumSlots 8
+      NumSlots 3
      }
     }
    }
@@ -917,13 +917,13 @@ $grp GenericEntity : "{EBBC859CCD94D96D}Prefabs/Props/EmptyStorages/USSR_AmmoBox
       SlotTemplate InventoryStorageSlot Podr {
        Prefab "{97064F8597F2D7BF}Prefabs/Weapons/Explosives/DemoBlock_TSh400g/DemoBlock_TSh400g.et"
       }
-      NumSlots 25
+      NumSlots 10
      }
      MultiSlotConfiguration "{6AE0EE3196B66FDA}" {
       SlotTemplate InventoryStorageSlot Wzr {
        Prefab "{ED488C938EC4482F}Prefabs/Items/Equipment/Detonators/BlastingMachine_M34/BlastingMachine_M34_USSR.et"
       }
-      NumSlots 8
+      NumSlots 3
      }
     }
    }
@@ -991,13 +991,13 @@ $grp GenericEntity : "{EBBC859CCD94D96D}Prefabs/Props/EmptyStorages/USSR_AmmoBox
       SlotTemplate InventoryStorageSlot Podr {
        Prefab "{97064F8597F2D7BF}Prefabs/Weapons/Explosives/DemoBlock_TSh400g/DemoBlock_TSh400g.et"
       }
-      NumSlots 25
+      NumSlots 10
      }
      MultiSlotConfiguration "{6AE0EE3196B66FDA}" {
       SlotTemplate InventoryStorageSlot Wzr {
        Prefab "{ED488C938EC4482F}Prefabs/Items/Equipment/Detonators/BlastingMachine_M34/BlastingMachine_M34_USSR.et"
       }
-      NumSlots 8
+      NumSlots 3
      }
     }
    }

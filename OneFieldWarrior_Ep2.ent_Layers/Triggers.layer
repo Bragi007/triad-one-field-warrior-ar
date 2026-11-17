@@ -1,54 +1,153 @@
-PolylineShapeEntity trigger {
- coords 3580.415 51.125 3653.697
- Points {
-  ShapePoint "{6AE14442A56CDA5D}" {
-   Position 0 0 0
+$grp PolylineShapeEntity {
+ trigger {
+  components {
+   LL_StatZoneComponent "{6AE3051E087EBBF5}" {
+   }
   }
-  ShapePoint "{6AE14442A5632D78}" {
-   Position 5 -0.066 0
-  }
-  ShapePoint "{6AE14442A73CFC3E}" {
-   Position 90.581 1.331 1.464
-  }
-  ShapePoint "{6AE14442A13727FE}" {
-   Position 88.913 5.288 56.805
-  }
-  ShapePoint "{6AE14442A3B16517}" {
-   Position -1.849 5.353 58.653
-  }
-  ShapePoint "{6AE144429DC89188}" {
-   Position -0.113 0.001 -0.183
-  }
- }
- IsClosed 1
-}
-GenericEntity Ammo1 : "{5BFC630B262321ED}Prefabs/Props/Military/SupplyBox/SupplyCrate/SupplyCrate_01/AmmoCrate_Vehicle.et" {
- components {
-  SCR_DamageManagerComponent "{5624A88D86EFE8BA}" {
-   "Additional hit zones" {
-    SCR_HitZone Default {
-     BaseDamageMultiplier 1
-     DamageReduction 0
-     "Kinetic multiplier" 1
-     "Fragmentation multiplier" 1
-     "Explosive multiplier" 1
-    }
+  coords 3580.415 51.125 3653.697
+  Points {
+   ShapePoint "{6AE305075E75AFC1}" {
+    Position -22.199 6.201 56.966
+   }
+   ShapePoint "{6AE305075800A819}" {
+    Position -21.862 0.625 -68.515
+   }
+   ShapePoint "{6AE3050757E3D36A}" {
+    Position -20.307 0.592 -75.116
+   }
+   ShapePoint "{6AE3050757546C3F}" {
+    Position -15.69 0.47 -80.909
+   }
+   ShapePoint "{6AE305073E4F501F}" {
+    Position -2.937 0.336 -84.169
+   }
+   ShapePoint "{6AE3050739D9DDF5}" {
+    Position 6.288 0.366 -85.118
+   }
+   ShapePoint "{6AE3050738CD4A2F}" {
+    Position 33.122 0.618 -88.345
+   }
+   ShapePoint "{6AE305073A5063A8}" {
+    Position 151.256 1.24 -100.491
+   }
+   ShapePoint "{6AE3050737846BB7}" {
+    Position 167.62 0.647 -67.234
+   }
+   ShapePoint "{6AE30507368A0B29}" {
+    Position 184.754 2.992 -36.381
+   }
+   ShapePoint "{6AE30507330368EC}" {
+    Position 158.339 3.062 -27.538
+   }
+   ShapePoint "{6AE305072DAF72F2}" {
+    Position 92.934 0.625 -25.077
+   }
+   ShapePoint "{6AE305072F623A51}" {
+    Position 88.865 1.151 1.018
+   }
+   ShapePoint "{6AE30507287F41AE}" {
+    Position 89.825 6.058 60.667
+   }
+   ShapePoint "{6AE3050727D70115}" {
+    Position -23.104 6.22 56.865
    }
   }
  }
- coords 3636.933 47.96 3680.503
-}
-GenericEntity : "{C30939E43230ED0F}Prefabs/Triggers/LL_Trigger_Destroy.et" {
- components {
-  LL_TriggerDestroy "{69BD22C391CCC3CE}" {
-   m_sMessage "Победа РФ, все ящики уничтожены "
-   m_aTargets {
-    LL_TriggerDestroyTarget "{6AE1444381BC5FB5}" {
-     m_sEntityName "Ammo1"
-     m_sDisplayName "Ящик с боепрепасами "
-    }
+ trigger2 {
+  components {
+   LL_StatZoneComponent "{6AE3051EF439A355}" {
    }
   }
+  coords 3691.668 51.75 3592.78
+  Points {
+   ShapePoint "{6AE30501FB9C392E}" {
+    Position 0 0 0
+   }
+   ShapePoint "{6AE30501F632FC55}" {
+    Position -14.64 0 -0.229
+   }
+   ShapePoint "{6AE30501F2A54850}" {
+    Position -17.241 0 -25.731
+   }
+   ShapePoint "{6AE30501EC733B97}" {
+    Position 7.65 0 -27.089
+   }
+   ShapePoint "{6AE30501E5F1C0D4}" {
+    Position 0.264 0 -0.275
+   }
+   ShapePoint "{6AE30501FB926C99}" {
+    Position 5 0 0
+   }
+  }
+  IsClosed 1
  }
- coords 3610.033 51.062 3649.35
+}
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ USSRLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Победа НАТО, РФ понесли критические потери"
+    m_iThreshold 5
+   }
+  }
+  coords 3667.037 54.628 3536.12
+ }
+ USLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Победа РФ, НАТО понесли критические потери"
+    m_sFactionKey "US"
+    m_iThreshold 3
+   }
+  }
+  coords 3693.369 55.444 3541.302
+ }
+}
+GenericEntity MissionTimer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "Время истекло, победа НАТО"\
+   ""
+   m_iSeconds 4800
+  }
+ }
+ coords 3621.585 59.623 3534.891
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ USSRSupremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа РФ, создано четырёхкратное преимущество"\
+    ""
+    m_sFactionKey "USSR"
+    m_sVersusFaction "US"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 3536.721 58.207 3600.624
+ }
+ USSupremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа НАТО, создано четырёхкратное преимущество"\
+    ""
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 3535.029 67.094 3622.916
+ }
+}
+$grp Vehicle : "{CC3421E8336901A1}Prefabs/Vehicles/Wheeled/M923A1/M923A1_arsenal_MERDC_USAF.et" {
+ M923A1 {
+  coords 3585.896 47.852 3685.837
+  angles 0 179.171 0
+ }
+ M923A2 {
+  coords 3638.212 47.864 3687.578
+  angles 0 179.171 0
+ }
+ M923A3 {
+  coords 3683.193 52.467 3573.189
+  angles 0 93.406 0
+ }
 }
