@@ -1,0 +1,33 @@
+PolylineShapeEntity : "{572E4151F14515AC}Prefabs/Map/LL_MapPolyZone.et" {
+ components {
+  LL_MapZoneComponent "{699CA7457093C9DF}" {
+   m_FillColor 0.502 0 0 1
+   m_OutlineColor 0.502 0 0 1
+   m_fOutlineWidth 7
+  }
+ }
+ coords 1628.652 14.627 3951.587
+ Points {
+  ShapePoint "{6AEEF63CF861F9A5}" {
+   Position 37.783 8.378 -162.793
+  }
+  ShapePoint "{6AEEF63CFB373463}" {
+   Position 15.166 8.288 -163.202
+  }
+  ShapePoint "{6AEEF63CF40F8F9F}" {
+   Position -27.107 8.143 -171.778
+  }
+  ShapePoint "{6AEEF63CF1B98D1F}" {
+   Position -21.553 8.623 -196.177
+  }
+  ShapePoint "{6AEEF63CEC9579BE}" {
+   Position 35.62 8.623 -188.35
+  }
+  ShapePoint "{6AEEF63CE99897ED}" {
+   Position 39.771 8.616 -186.568
+  }
+  ShapePoint "{6AEEF63CE8D558B1}" {
+   Position 37.693 8.427 -163.15
+  }
+ }
+}

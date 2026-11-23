@@ -1,0 +1,66 @@
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ USSRLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Победа НАТО, РФ понесли критические потери "
+    m_iThreshold 3
+   }
+  }
+  coords 1493.807 22.404 3795.619
+ }
+ USLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Победа РФ, НАТО понесли критические потери"
+    m_sFactionKey "US"
+    m_iThreshold 5
+   }
+  }
+  coords 1479.154 16.688 3749.456
+ }
+}
+GenericEntity MissionTimer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "Победа РФ, информатор жив"
+   m_iSeconds 4800
+  }
+ }
+ coords 1531.999 18.066 3710.534
+}
+GenericEntity : "{42877F459BC30CDB}Prefabs/Triggers/LL_Trigger_DefeatGroup.et" {
+ components {
+  LL_TriggerDefeatGroup "{69BD22C33D35A288}" {
+   m_sMessage "Победа НАТО"
+   m_sMessageFaction "Убит информатор"
+   m_sGroupEntityName "INFO"
+   m_fStatPoints 20
+   m_fStatMaxPerPlayer 1
+  }
+ }
+ coords 1662.01 23.25 3766.776
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ USSRSupremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа РФ, создано четырёхкратное преимущество"\
+    ""
+    m_sFactionKey "USSR"
+    m_sVersusFaction "US"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 1462.116 15.824 3655.531
+ }
+ USSupremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа НАТО, создано четырёхкратное преимущество"\
+    ""
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 1494.633 18.403 3632.237
+ }
+}
