@@ -74,6 +74,17 @@ $grp Vehicle : "{45DDFA40E1CB6B82}Prefabs/Vehicles/Wheeled/Stryker/M1296/Stryker
   angles 0 89.827 0
  }
 }
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ {
+  coords 4177.563 38.374 4494.528
+ }
+ {
+  coords 4405.919 44.778 4439.981
+ }
+ {
+  coords 4467.486 45.781 4470.545
+ }
+}
 $grp Vehicle : "{CC55611936C21F25}Prefabs/Vehicles/Wheeled/M998/M1025_USAF.et" {
  M1025_USAF1 {
   components {
@@ -142,7 +153,7 @@ $grp SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
     m_iSquad 0
    }
   }
-  coords 4495.72 46.452 4488.419
+  coords 4498.718 48.367 4489.717
   angles 0 -28.454 0
   m_aUnitPrefabSlots {
    "{435EE38C54D2D8D3}Prefabs/Characters/Factions/BLUFOR/US_Army/OS_Character_US_BaseLoadout.et"
