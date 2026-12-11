@@ -1,0 +1,163 @@
+PolylineShapeEntity RussianBaseTriger {
+ components {
+  LL_StatZoneComponent "{6AD54B6FE4A73B51}" {
+  }
+ }
+ coords 708.923 19.562 2078.262
+ Points {
+  ShapePoint "{6AD55DBCD932AD96}" {
+   Position -3.014 0 -0.065
+  }
+  ShapePoint "{6AD55DBCD04B64B7}" {
+   Position -64.415 0 1.249
+  }
+  ShapePoint "{6AD55DBCCC5A4192}" {
+   Position -63.859 0 40.913
+  }
+  ShapePoint "{6AD55DBCCF9CC97C}" {
+   Position -61.809 0 40.96
+  }
+  ShapePoint "{6AD55DBCCE0B08A9}" {
+   Position -61.619 0 48.82
+  }
+  ShapePoint "{6AD55DBCC89CF5E7}" {
+   Position -62.898 0 49.379
+  }
+  ShapePoint "{6AD55DBCCB92CAA1}" {
+   Position -62.664 0 55.328
+  }
+  ShapePoint "{6AD55DBCCA8B02FC}" {
+   Position -59.996 0 58.313
+  }
+  ShapePoint "{6AD55DBCC7F88A17}" {
+   Position -46.486 0.025 60.186
+  }
+  ShapePoint "{6AD55DBCBC5737D0}" {
+   Position 23.633 0 59.933
+  }
+  ShapePoint "{6AD55DBCB825C20E}" {
+   Position 23.264 0 21.013
+  }
+  ShapePoint "{6AD55DBCB59591F5}" {
+   Position -0.228 0 21.667
+  }
+  ShapePoint "{6AD55DBCB1537A5B}" {
+   Position -1.064 0 -0.141
+  }
+ }
+ IsClosed 1
+ LineColor 0.251 0.502 0 1
+}
+GenericEntity BaseCapture : "{0966A23E54B971A6}Prefabs/Triggers/LL_Trigger_ZoneCapture.et" {
+ components {
+  LL_TriggerZoneCapture "{69BB4EC6DDE48C6F}" {
+   m_sMessage "Силы НАТО захватили аэродром. Победа НАТО"
+   m_sZoneEntityName "RussianBaseTriger"
+   m_sZoneDisplayName "аэродром"
+   m_sAttackerFaction "RHS_USAF"
+   m_sDefenderFaction "RHS_AFRF"
+   m_aFlagNames {
+    "Flag1"
+    "Flag2"
+    "Flag3"
+   }
+   m_fStatPoints 20
+   m_fStatMaxPerPlayer 1
+   m_aConditions {
+    LL_TriggerFactionCondition "{69BD22C0D8849EA6}" {
+     m_sFaction "RHS_USAF"
+     m_sVersusFaction "RHS_AFRF"
+     m_fVersusMultiplier 2
+    }
+    LL_TriggerFactionCondition "{69BD22C261674367}" {
+     m_sFaction "RHS_USAF"
+     m_iVersusNumber 1
+    }
+   }
+   m_fHoldSeconds 120
+  }
+ }
+ coords 654.227 19.563 2111.023
+}
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ USSRLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sFactionKey "RHS_AFRF"
+    m_sMessage "Силы РФ понесли критические потери. Победа НАТО"
+    m_iThreshold 3
+   }
+  }
+  coords 657.599 19.563 2101.182
+ }
+ USLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Силы НАТО понесли критические потери. Победа РФ"
+    m_sFactionKey "RHS_USAF"
+    m_iThreshold 5
+   }
+  }
+  coords 668.21 19.563 2083.121
+ }
+}
+GenericEntity MissionTimer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "Время эпизода истекло. Силы НАТО не захватили аэродром. Победа РФ"
+   m_iSeconds 4800
+  }
+ }
+ coords 678.055 19.563 2081.967
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ USSRSupremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа РФ. Создан четырёхкратный перевес численности над силами НАТО"
+    m_sFactionKey "RHS_AFRF"
+    m_sVersusFaction "RHS_USAF"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 682.109 19.562 2086.276
+ }
+ USSupremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sFactionKey "RHS_USAF"
+    m_sVersusFaction "RHS_AFRF"
+    m_sMessage "Победа НАТО. Создан четырёхкратный перевес численности над силами РФ"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 681.228 19.562 2093.049
+ }
+}
+$grp GenericEntity : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
+ Flag1 {
+  components {
+   SlotManagerComponent "{55DAE04E55ECE7FA}" {
+    Slots {
+     EntitySlotInfo Flag {
+     }
+    }
+   }
+  }
+  coords 693.342 30.047 2098.927
+ }
+ Flag2 {
+  components {
+   SlotManagerComponent "{55DAE04E55ECE7FA}" {
+    Slots {
+     EntitySlotInfo Flag {
+     }
+    }
+   }
+  }
+  coords 647.588 19.562 2128.058
+ }
+ Flag3 {
+  coords 660.818 40.016 2086.739
+ }
+}

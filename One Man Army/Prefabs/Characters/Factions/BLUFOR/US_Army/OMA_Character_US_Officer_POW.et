@@ -1,0 +1,137 @@
+SCR_ChimeraCharacter : "{435EE38C54D2D8D3}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_PL.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Prefab ""
+      }
+     }
+    }
+   }
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Пленный офицер США"
+    m_sFaction "RHS_USAF"
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate ""
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFDC}" {
+   WeaponTemplate ""
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{9911F55EC05D1A64}Prefabs/Characters/HeadGear/Hat_Patrol_US_01/Hat_Patrol_US_02.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab ""
+    }
+    LoadoutSlotInfo Back {
+     Prefab ""
+    }
+    LoadoutSlotInfo Vest {
+     Prefab ""
+    }
+    LoadoutSlotInfo HandWear {
+     Prefab ""
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{629137270BCB843A}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{629137270BCB842F}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{629137270BCB8429}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{629137270BCB8416}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6298BB849C5BB1C2}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6298BB849C44C60A}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6298BB849DA0DA0D}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6298BB849DE0B6D5}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{62913729AC6E20C5}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{62913729A7DA34DD}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{62913729BC38BC62}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B11BC141DFA519B}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B11D9DA514F1C24}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B11C4DFB8339C92}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B11C46E30C3BF23}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B1137E315424774}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B11DCA291B727A8}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B119785818F2F35}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B11680108BAE11A}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B117BA3982C4A78}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B1184BB80991603}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B113917B01C0D2D}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B167C2AAB4AF8F9}" {
+     TargetStorage "Pants/CP_G3_Pants_KpadsG3_MC.et"
+     PrefabsToSpawn {
+      "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et" "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et" "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et" "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et" "{D70216B1B2889129}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_US_01.et" "{D70216B1B2889129}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_US_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et"
+     }
+    }
+   }
+  }
+  ActionsManagerComponent "{520EA1D2F659CE02}" {
+   additionalActions {
+    OMA_IdentifyOfficerAction "{6B16D58AA5B9E915}" {
+     ParentContextList {
+      "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6B16A32D3F8D8004}" {
+      Name "Опознать офицера"
+     }
+     VisibilityRange 2
+     Duration 4
+    }
+   }
+  }
+ }
+}

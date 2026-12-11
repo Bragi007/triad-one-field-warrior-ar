@@ -1,0 +1,80 @@
+SCR_MapEntity MapEntity : "{731564B66F91B107}Prefabs/World/Game/MapEntity.et" {
+ coords 2304 55 2308
+ "Map Geometry Data" "{3C83E5DB5DE669AC}West Zagoria/West Zagoria.topo"
+ "Satellite background image" "{F4CC9657467C7AA7}West Zagoria/WZMapNew.edds"
+ {
+  CommentEntity {
+   coords 0 1 0
+   m_Comment "MapEntity: "\
+   "Set up map textures"
+   m_Color 0 0 0
+   m_FaceCamera 1
+   m_TextBackground 1
+   m_BackgroundColor 1 0.6 0
+   m_BackgroundTransparency 0
+  }
+ }
+}
+SCR_AIWorld SCR_AIWorld : "{E0A05C76552E7F58}Prefabs/AI/SCR_AIWorld.et" {
+ coords 2304 55 2307
+ {
+  CommentEntity {
+   coords 0 1 0
+   m_Comment "SCR_AIWorld: "\
+   "Configure navigation mesh"
+   m_Color 0 0 0
+   m_FaceCamera 1
+   m_TextBackground 1
+   m_BackgroundColor 1 0.6 0
+   m_BackgroundTransparency 0
+  }
+ }
+}
+PerceptionManager PerceptionManager : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
+ coords 2304 55 2306
+}
+LL_GameModeCoop LL_GameMode_Lobby1 : "{E270881FCEBB1B99}Prefabs/MP/Modes/Editor/LL_GameMode_Lobby.et" {
+ components {
+  LL_VehicleAccess "{6B12857061B38C0A}" {
+   m_aCrewRoles {
+    LL_CrewRoleEntry "{6B129E41CB33A6C5}" {
+     m_sPrefab "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_Crew.et"
+     m_eGrants CREW
+    }
+    LL_CrewRoleEntry "{6B129520994BD0B2}" {
+     m_sPrefab "{F74A587B6E4DA0A8}Prefabs/Characters/Factions/OPFOR/RF/20s/TMF_Character_RF_Driver.et"
+     m_eGrants CREW
+    }
+    LL_CrewRoleEntry "{6B12C041D50CF7F3}" {
+     m_sPrefab "{0CC6C9ADA9CC82E2}Prefabs/Characters/Factions/OPFOR/RF/20s/TMF_Character_RF_CrewGunner.et"
+     m_eGrants CREW
+    }
+   }
+   m_aRestrictedVehicles {
+    LL_RestrictedVehicleEntry "{6B128F3D32648812}" {
+     m_sPrefab "{45DDFA40E1CB6B82}Prefabs/Vehicles/Wheeled/Stryker/M1296/Stryker_Dragoon.et"
+     m_ePilotRequires CREW
+     m_eTurretRequires CREW
+    }
+    LL_RestrictedVehicleEntry "{6B12B1D0FD542AFF}" {
+     m_sPrefab "{31F0866273C46D76}Prefabs/Vehicles/Wheeled/K17/APC_K17_Berezok.et"
+     m_ePilotRequires CREW
+     m_eTurretRequires CREW
+    }
+    LL_RestrictedVehicleEntry "{6B12862CD944E5C1}" {
+     m_sPrefab "{944D59BF5EC046D6}Prefabs/Vehicles/Wheeled/K17/APC_K17_Berezok_tan.et"
+     m_ePilotRequires CREW
+     m_eTurretRequires CREW
+    }
+   }
+  }
+  SCR_TimeAndWeatherHandlerComponent "{5EE3229927D4D2F5}" {
+   m_iStartingHours 10
+   m_iDay 17
+   m_iMonth 6
+   m_iYear 2019
+  }
+ }
+ coords 2304.47 55 2290.887
+ m_iFreezeTime 300000
+}

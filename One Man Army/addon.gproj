@@ -1,0 +1,24 @@
+GameProject {
+ ID "OneManArmy"
+ GUID "6AA2DE36962F0EBF"
+ TITLE "One Man Army"
+ Dependencies {
+  "58D0FB3206B6F859" "699319AAA5BFC57F" "6044F5AB4E6F9D5A" "595F2BF2F44836FB" "DEADC0DE00000007" "69FF2C2B633BBC25" "5B02128D896F7DE8" "DEADC0DE00000005" "DEADC0DE00000003" "5AF6E0F075D79473" "DEADC0DE00000008" "DEADC0DE00000001" "69AD3D402EBF15A9"
+ }
+ Configurations {
+  GameProjectConfig PC {
+   DefaultSettings EngineUserSettings "{5702F087A781A9FC}" {
+   }
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

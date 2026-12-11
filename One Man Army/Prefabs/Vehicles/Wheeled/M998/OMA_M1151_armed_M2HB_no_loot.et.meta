@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{4E44FD0C0336C9A5}Prefabs/Vehicles/Wheeled/M998/OMA_M1151_armed_M2HB_no_loot.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

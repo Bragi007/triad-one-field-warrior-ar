@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{CB786986A8EF0FFA}Prefabs/Vehicles/Wheeled/M998/OMA_M1167_armed_TOW_no_loot.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
