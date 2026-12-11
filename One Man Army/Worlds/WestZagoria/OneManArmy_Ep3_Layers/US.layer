@@ -394,8 +394,8 @@ $grp SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
     m_iSquad 0
    }
   }
-  coords 1646.397 23.243 3762.505
-  angles 0 170.941 0
+  coords 1636.29 20.312 3824.594
+  angles 0 173.884 0
   m_faction "RHS_USAF"
   m_aUnitPrefabSlots {
    "{477116DF0699483D}Prefabs/Characters/Factions/BLUFOR/US_Army/OMA_Character_US_Officer_POW.et"
