@@ -295,8 +295,8 @@ $grp SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
    "{47BB1B305A349D5E}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_AMG.et"
    "{D5A19143E04055C5}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_AT.et"
    "{B3CAC7812219E786}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_GL.et"
-   "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_Crew.et"
-   "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_Crew.et"
+   "{9828070A664F95BE}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_Rifleman.et"
+   "{9828070A664F95BE}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_Rifleman.et"
   }
  }
  US7 {
@@ -320,8 +320,8 @@ $grp SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
    "{47BB1B305A349D5E}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_AMG.et"
    "{D5A19143E04055C5}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_AT.et"
    "{B3CAC7812219E786}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_GL.et"
-   "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_Crew.et"
-   "{E1CB513B8B9B08F6}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_Crew.et"
+   "{9828070A664F95BE}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_Rifleman.et"
+   "{9828070A664F95BE}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_Rifleman.et"
   }
  }
  SpN {
