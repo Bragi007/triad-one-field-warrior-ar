@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{E5B9D6DCC19A7F7B}Prefabs/Weapons/HeavyWeapons/9M133/OMA_Weapon_9M133.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

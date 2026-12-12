@@ -1,0 +1,68 @@
+MatPBRMulti {
+ DirtUserOpacity 1
+ MudUserOpacity 1
+ CavityFromAO 0.3
+ MaskMap "{CF08C25F68E8FECF}Assets/Vehicles/Wheeled/Stryker/Data/Textures/Dragoon_Body_NMO.edds"
+ MaskRedScale 1
+ MaskGreenScale 0
+ MaskBlueScale 0.5
+ VFXMap "{CF08C25F68E8FECF}Assets/Vehicles/Wheeled/Stryker/Data/Textures/Dragoon_Body_NMO.edds"
+ GlobalNMOMap "{CF08C25F68E8FECF}Assets/Vehicles/Wheeled/Stryker/Data/Textures/Dragoon_Body_NMO.edds"
+ MudOpacity 0
+ MudBCRMap "{AE37874A11911124}Assets/_SharedData/Dirt/ST_Mud_01_BCR.edds"
+ MudNMOMap "{96EF3CD8C8E643BA}Assets/_SharedData/Dirt/ST_Mud_01_NMO.edds"
+ MudMaskMap "{816ABEBED1A52FF3}Assets/_SharedData/DetailMask/ST_Mud_01_Mask.edds"
+ MudUVTransform MatUVTransform "{BB5308F4785CB2B2}" {
+  TilingU 8
+  TilingV 8
+ }
+ DirtOpacity 0.9
+ DirtLayerSharpness 0.3
+ DirtColor 0.13 0.112 0.085 1
+ DirtRoughness 1.6
+ DirtBCRMap "{366028E90066FC57}Assets/_SharedData/Dirt/ST_Dirt_Sand_BCR.edds"
+ DirtMaskMap "{DE18086A9CA88FBA}Assets/_SharedData/DetailMask/ST_Dirt_04_Mask1.edds"
+ DirtUVTransform MatUVTransform "{70ADC57BA7E82DF4}" {
+  TilingU 8
+  TilingV 8
+ }
+ Enabled_4 1
+ Color_4 0.0929 0.0818 0.062 1
+ BCR_4 "{366028E90066FC57}Assets/_SharedData/Dirt/ST_Dirt_Sand_BCR.edds"
+ NMO_4 "{839CBC1678749998}Assets/_SharedData/Metal/ST_MetalPaint_Coated_1m_NMO.edds"
+ MaskSharpness_4 1.2
+ MaskOffset_4 0
+ Mask_4 "{DE18086A9CA88FBA}Assets/_SharedData/DetailMask/ST_Dirt_04_Mask1.edds"
+ UVTransform_4 MatUVTransform "{CC20C13B8FF56F9F}" {
+  TilingU 4
+  TilingV 4
+ }
+ DetNormal_4 0.3
+ Roughness_4 1.2
+ Metalness_4 0
+ Enabled_2 1
+ Color_2 0.026 0.03 0.023 1
+ BCR_2 "{6390F3AA091C74E1}Assets/_SharedData/Metal/ST_MetalPaint_Mate_1m_BCR.edds"
+ NMO_2 "{5E9B5A9AF633BD94}Assets/_SharedData/Metal/ST_Steel_Battered_NMO.edds"
+ MaskSharpness_2 1.2
+ Mask_2 "{2563D86FF583B1EF}Assets/_SharedData/DetailMask/ST_Metal_Rust_01_Mask1.edds"
+ MaskUVScale_2 0.25
+ UVTransform_2 MatUVTransform "{3D43EBF7332B32F9}" {
+  TilingU 8
+  TilingV 8
+ }
+ DetNormal_2 0.3
+ Roughness_2 2.4
+ Metalness_2 0
+ Color_1 0.0453 0.0548 0.0393 1
+ BCR_1 "{884C38B4DD0DD84A}Assets/_SharedData/Metal/ST_Metal_Worn_01_BCR.edds"
+ NMO_1 "{B0948326047A8AD4}Assets/_SharedData/Metal/ST_Metal_Worn_01_NMO.edds"
+ UVTransform_1 MatUVTransform "{5860450F254255BC}" {
+  TilingU 9.600000000000001
+  TilingV 9.600000000000001
+  Rotation 80
+ }
+ DetNormal_1 0.7
+ Roughness_1 1.5
+ Metalness_1 0
+}

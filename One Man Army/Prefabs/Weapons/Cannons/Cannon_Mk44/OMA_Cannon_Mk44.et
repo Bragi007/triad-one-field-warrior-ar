@@ -1,0 +1,12 @@
+GenericEntity : "{CF10BAD4FF2B0ED2}Prefabs/Weapons/Cannons/Cannon_Mk44/Cannon_Mk44.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    MuzzleComponent "{50F64C4591CD7AA6}" {
+     MagazineTemplate "{D44846EBD90EA29E}Prefabs/Weapons/Magazines/Magazine_Mk44/OMA_Magazine_Mk44_78rnd_APFSDS.et"
+    }
+   }
+  }
+ }
+}

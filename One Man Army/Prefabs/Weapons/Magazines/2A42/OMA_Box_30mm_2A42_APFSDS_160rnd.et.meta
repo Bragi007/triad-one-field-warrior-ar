@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{C6F73E6F01011B2E}Prefabs/Weapons/Magazines/2A42/OMA_Box_30mm_2A42_APFSDS_160rnd.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

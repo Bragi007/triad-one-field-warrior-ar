@@ -1,0 +1,8 @@
+TracerProjectile : "{5A2E0AD043840F2A}Prefabs/Weapons/Ammo/30x165/Ammo_30mm_APT_3UBR6.et" {
+ ID "476AE74AA8E99E2E"
+ components {
+  ShellMoveComponent "{851AA4A2AE0A5691}" {
+   PenetrationDepth 510
+  }
+ }
+}

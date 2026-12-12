@@ -1,0 +1,8 @@
+TracerProjectile : "{DB3235C23AACE5FD}Prefabs/Weapons/Ammo/WCS/Ammo_30x173_APFSDST_MK258.et" {
+ ID "70242781DB2FDA8A"
+ components {
+  ShellMoveComponent "{851AA4A2AE0A5691}" {
+   PenetrationDepth 910
+  }
+ }
+}

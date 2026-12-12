@@ -1,0 +1,12 @@
+GenericEntity : "{50441A9C9DA65037}Prefabs/Weapons/HeavyWeapons/2A42/Weapon_2A42.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    MuzzleComponent "{5C62B42782DC2BB9}" {
+     MagazineTemplate "{C6F73E6F01011B2E}Prefabs/Weapons/Magazines/2A42/OMA_Box_30mm_2A42_APFSDS_160rnd.et"
+    }
+   }
+  }
+ }
+}

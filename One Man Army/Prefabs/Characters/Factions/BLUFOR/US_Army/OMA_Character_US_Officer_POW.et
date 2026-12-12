@@ -1,6 +1,12 @@
 SCR_ChimeraCharacter : "{435EE38C54D2D8D3}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_PL.et" {
  ID "520EC961A090B1EE"
  components {
+  CharacterGrenadeSlotComponent "{520EA1D2F659CE6E}" {
+   WeaponTemplate ""
+  }
+  CharacterGrenadeSlotComponent "{5A6CDA0CCF43068E}" {
+   WeaponTemplate ""
+  }
   SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
    components {
     SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {

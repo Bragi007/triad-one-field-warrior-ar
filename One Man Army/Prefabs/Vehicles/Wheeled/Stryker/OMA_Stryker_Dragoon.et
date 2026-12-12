@@ -1,0 +1,56 @@
+Vehicle : "{45DDFA40E1CB6B82}Prefabs/Vehicles/Wheeled/Stryker/M1296/Stryker_Dragoon.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  ParametricMaterialInstanceComponent "{69EC6CD348CFF543}" {
+   UserParamOne 60
+   UserParamTwo 60
+  }
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{2AB96C183AE9EC12}" {
+     SourceMaterial "STYKER_base_exterior_Body"
+     AssignedMaterial "{CFB7B221F2F34F06}Assets/Vehicles/Wheeled/Stryker/Data/OMA_Stryker_Base_Exterior_Body.emat"
+    }
+   }
+  }
+  SCR_WheeledDamageManagerComponent "{141326E9FD94FE40}" {
+   "Additional hit zones" {
+    SCR_FlammableHitZone Hull {
+     DamageThreshold 400
+     "Kinetic multiplier" 1
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WheelSlotInfo Wheel_L01 {
+     Prefab "{37F060DD80960DB4}Prefabs/Vehicles/Wheeled/Stryker/OMA_Stryker_Wheel.et"
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     Prefab "{37F060DD80960DB4}Prefabs/Vehicles/Wheeled/Stryker/OMA_Stryker_Wheel.et"
+    }
+    SCR_WheelSlotInfo Wheel_L03 {
+     Prefab "{37F060DD80960DB4}Prefabs/Vehicles/Wheeled/Stryker/OMA_Stryker_Wheel.et"
+    }
+    SCR_WheelSlotInfo Wheel_L04 {
+     Prefab "{37F060DD80960DB4}Prefabs/Vehicles/Wheeled/Stryker/OMA_Stryker_Wheel.et"
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     Prefab "{37F060DD80960DB4}Prefabs/Vehicles/Wheeled/Stryker/OMA_Stryker_Wheel.et"
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     Prefab "{37F060DD80960DB4}Prefabs/Vehicles/Wheeled/Stryker/OMA_Stryker_Wheel.et"
+    }
+    SCR_WheelSlotInfo Wheel_R03 {
+     Prefab "{37F060DD80960DB4}Prefabs/Vehicles/Wheeled/Stryker/OMA_Stryker_Wheel.et"
+    }
+    SCR_WheelSlotInfo Wheel_R04 {
+     Prefab "{37F060DD80960DB4}Prefabs/Vehicles/Wheeled/Stryker/OMA_Stryker_Wheel.et"
+    }
+    RegisteringComponentSlotInfo Dragoon_Turret {
+     Prefab "{6C4863FAFBA9C9A6}Prefabs/Vehicles/Wheeled/Stryker/OMA_Stryker_Dragoon_Turret.et"
+    }
+   }
+  }
+ }
+}

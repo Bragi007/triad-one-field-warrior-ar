@@ -70,5 +70,12 @@ Vehicle : "{31F0866273C46D76}Prefabs/Vehicles/Wheeled/K17/APC_K17_Berezok.et" {
     }
    }
   }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Turret {
+     Prefab "{10016789D10398F1}Prefabs/Vehicles/Wheeled/K17/OMA_Turret_K17_Berezok.et"
+    }
+   }
+  }
  }
 }

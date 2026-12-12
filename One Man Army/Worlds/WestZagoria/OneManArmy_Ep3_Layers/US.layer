@@ -1,4 +1,4 @@
-$grp Vehicle : "{45DDFA40E1CB6B82}Prefabs/Vehicles/Wheeled/Stryker/M1296/Stryker_Dragoon.et" {
+$grp Vehicle : "{C557B2E969DB2969}Prefabs/Vehicles/Wheeled/Stryker/OMA_Stryker_Dragoon.et" {
  Stryker_Dragoon1 {
   components {
    LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {

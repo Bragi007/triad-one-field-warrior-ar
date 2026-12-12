@@ -5,8 +5,8 @@ $grp Vehicle : "{4E44FD0C0336C9A5}Prefabs/Vehicles/Wheeled/M998/OMA_M1151_armed_
     m_sGroupName "US3"
    }
   }
-  coords 4118.439 70.207 3162.835
-  angles -9.427 41.09 0
+  coords 4124.197 68.956 3167.228
+  angles 11.239 -137.278 -0.444
  }
  M1151_noloot_US4 {
   components {
@@ -14,8 +14,8 @@ $grp Vehicle : "{4E44FD0C0336C9A5}Prefabs/Vehicles/Wheeled/M998/OMA_M1151_armed_
     m_sGroupName "US4"
    }
   }
-  coords 4150.977 64.16 3186.23
-  angles -2.928 64.821 -0.188
+  coords 4163.699 63.6 3192.216
+  angles 2.001 -116.065 0.017
  }
  M1151_noloot_US5 {
   components {
@@ -23,79 +23,17 @@ $grp Vehicle : "{4E44FD0C0336C9A5}Prefabs/Vehicles/Wheeled/M998/OMA_M1151_armed_
     m_sGroupName "US5"
    }
   }
-  coords 4209.422 62.603 3209.67
-  angles -1.46 70.011 0.226
+  coords 4220.13 62.627 3212.104
+  angles -0.871 -103.333 0.206
  }
- M1151_noloot_US6 {
-  components {
-   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-    m_sGroupName "US6"
-   }
-  }
-  coords 3126.124 27.611 4010.764
-  angles 1.307 59.101 0
- }
- M1151_noloot_US7 {
-  components {
-   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-    m_sGroupName "US7"
-   }
-  }
-  coords 3164.08 28.72 4036.711
-  angles 1.303 54.739 -0.099
- }
-}
-$grp Vehicle : "{CB786986A8EF0FFA}Prefabs/Vehicles/Wheeled/M998/OMA_M1167_armed_TOW_no_loot.et" {
- M1167_TOW_US6 {
-  components {
-   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-    m_sGroupName "US6"
-   }
-  }
-  coords 3119.259 27.311 4006.656
-  angles 1.307 59.101 0
- }
- M1167_TOW_US7 {
-  components {
-   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-    m_sGroupName "US7"
-   }
-   SCR_UniversalInventoryStorageComponent "{5916C587FC993363}" {
-    MultiSlots {
-     MultiSlotConfiguration "{66F2D69AD3FC9116}" {
-      NumSlots 1
-     }
-    }
-   }
-  }
-  coords 3170.612 29.020 4041.329
-  angles 1.303 54.739 -0.099
- }
-}
-$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
- {
-  coords 2745.56 14.17 4313.124
- }
- {
-  coords 3144.57 28.134 4021.971
- }
- {
-  coords 3701.975 51.75 3599.909
- }
- {
-  coords 4172.02 67.586 3196.045
-  angles -4.608 -0.123 1.532
- }
-}
-$grp Vehicle : "{4E44FD0C0336C9A5}Prefabs/Vehicles/Wheeled/M998/OMA_M1151_armed_M2HB_no_loot.et" {
  M1151_noloot_US3b0 {
   components {
    LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
     m_sGroupName "US3"
    }
   }
-  coords 4124.601 68.584 3169.036
-  angles -12.459 41.803 0
+  coords 4117.821 70.498 3161.164
+  angles 6.944 -136.573 0.438
  }
  M1151_noloot_US4b1 {
   components {
@@ -103,8 +41,8 @@ $grp Vehicle : "{4E44FD0C0336C9A5}Prefabs/Vehicles/Wheeled/M998/OMA_M1151_armed_
     m_sGroupName "US4"
    }
   }
-  coords 4161.076 63.714 3191.002
-  angles -2.305 64.252 -1.076
+  coords 4153.673 64.053 3187.293
+  angles 2.001 -116.611 -0.002
  }
  M1151_noloot_US5b2 {
   components {
@@ -112,8 +50,8 @@ $grp Vehicle : "{4E44FD0C0336C9A5}Prefabs/Vehicles/Wheeled/M998/OMA_M1151_armed_
     m_sGroupName "US5"
    }
   }
-  coords 4219.593 62.619 3212.291
-  angles -0.16 77.694 -0.876
+  coords 4209.205 62.606 3209.511
+  angles 0.862 -105.614 -0.241
  }
  M1151_noloot_SpNb3 {
   components {
@@ -132,6 +70,67 @@ $grp Vehicle : "{4E44FD0C0336C9A5}Prefabs/Vehicles/Wheeled/M998/OMA_M1151_armed_
   }
   coords 2748.657 14.155 4321.063
   angles 0.169 144.873 -0.179
+ }
+ M1151_noloot_US6 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US6"
+   }
+  }
+  coords 3083.076 27.105 3744.204
+  angles -3.21 -151.672 0.301
+ }
+ M1151_noloot_US7 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US7"
+   }
+  }
+  coords 3060.392 25.094 3703.5
+  angles 0 -149.576 0
+ }
+}
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ {
+  coords 2745.56 14.17 4313.124
+ }
+ {
+  coords 3701.975 51.75 3599.909
+ }
+ {
+  coords 4172.02 67.586 3196.045
+  angles -4.608 -0.123 1.532
+ }
+ {
+  coords 3072.098 26.094 3724.959
+  angles -1.266 155.8 1.55
+ }
+}
+$grp Vehicle : "{CB786986A8EF0FFA}Prefabs/Vehicles/Wheeled/M998/OMA_M1167_armed_TOW_no_loot.et" {
+ M1167_TOW_US6 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US6"
+   }
+  }
+  coords 3086.865 27.541 3751.245
+  angles -2.787 -151.676 -0.486
+ }
+ M1167_TOW_US7 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US7"
+   }
+   SCR_UniversalInventoryStorageComponent "{5916C587FC993363}" {
+    MultiSlots {
+     MultiSlotConfiguration "{66F2D69AD3FC9116}" {
+      NumSlots 1
+     }
+    }
+   }
+  }
+  coords 3056.348 24.905 3696.603
+  angles -2.449 -149.625 0.639
  }
 }
 $grp SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
@@ -274,6 +273,30 @@ $grp SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
    "{0F0BBBB4E64F69E9}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_Marksman.et"
   }
  }
+ SpN {
+  components {
+   AIFormationComponent "{507E9DC12F541FE6}" {
+    DefaultFormation "line"
+   }
+   LL_GroupCallsign "{6AE1445F03D493B0}" {
+    m_iCompany 3
+    m_iPlatoon 0
+    m_iSquad 0
+   }
+  }
+  coords 2745.019 14.187 4318.57
+  angles 0 58.12 0
+  m_faction "RHS_USAF"
+  m_aUnitPrefabSlots {
+   "{F0A861E51A44C587}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_SL.et"
+   "{3477811A21DE692F}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_GL.et"
+   "{FD2BAB6228FC9E5D}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_Sapper.et"
+   "{3DD67668AEED9D4C}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_Rifleman.et"
+   "{3DD67668AEED9D4C}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_Rifleman.et"
+   "{3DD67668AEED9D4C}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_Rifleman.et"
+   "{FB4F7D217E79B123}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_Marksman.et"
+  }
+ }
  US6 {
   components {
    AIFormationComponent "{507E9DC12F541FE6}" {
@@ -285,8 +308,8 @@ $grp SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
     m_iSquad 0
    }
   }
-  coords 3119.754 27.168 3999.246
-  angles 0 -31.384 0
+  coords 3084.295 27.719 3756.484
+  angles 0.199 120.163 3.218
   m_faction "RHS_USAF"
   m_aUnitPrefabSlots {
    "{529A1E4B04B585FE}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SL.et"
@@ -310,8 +333,8 @@ $grp SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
     m_iSquad 0
    }
   }
-  coords 3164.882 28.641 4030.147
-  angles 0 -33.181 0
+  coords 3057.856 25.06 3709.985
+  angles 0.767 121 0.461
   m_faction "RHS_USAF"
   m_aUnitPrefabSlots {
    "{529A1E4B04B585FE}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SL.et"
@@ -322,30 +345,6 @@ $grp SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
    "{B3CAC7812219E786}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_GL.et"
    "{9828070A664F95BE}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_Rifleman.et"
    "{9828070A664F95BE}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_Rifleman.et"
-  }
- }
- SpN {
-  components {
-   AIFormationComponent "{507E9DC12F541FE6}" {
-    DefaultFormation "line"
-   }
-   LL_GroupCallsign "{6AE1445F03D493B0}" {
-    m_iCompany 3
-    m_iPlatoon 0
-    m_iSquad 0
-   }
-  }
-  coords 2745.019 14.187 4318.57
-  angles 0 58.12 0
-  m_faction "RHS_USAF"
-  m_aUnitPrefabSlots {
-   "{F0A861E51A44C587}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_SL.et"
-   "{3477811A21DE692F}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_GL.et"
-   "{FD2BAB6228FC9E5D}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_Sapper.et"
-   "{3DD67668AEED9D4C}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_Rifleman.et"
-   "{3DD67668AEED9D4C}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_Rifleman.et"
-   "{3DD67668AEED9D4C}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_Rifleman.et"
-   "{FB4F7D217E79B123}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_Marksman.et"
   }
  }
 }
@@ -810,8 +809,8 @@ $grp GenericEntity : "{EBBC859CCD94D96D}Prefabs/Props/EmptyStorages/USSR_AmmoBox
     }
    }
   }
-  coords 3122.132 27.338 4003.364
-  angles 1.145 -30.747 0.723
+  coords 3083.372 27.495 3752.302
+  angles -0.031 124.247 3.224
  }
  {
   components {
@@ -877,7 +876,7 @@ $grp GenericEntity : "{EBBC859CCD94D96D}Prefabs/Props/EmptyStorages/USSR_AmmoBox
     }
    }
   }
-  coords 3167.525 28.731 4033.279
-  angles 1.145 -30.747 0.723
+  coords 3056.407 25.094 3705.04
+  angles 0 121.546 0
  }
 }

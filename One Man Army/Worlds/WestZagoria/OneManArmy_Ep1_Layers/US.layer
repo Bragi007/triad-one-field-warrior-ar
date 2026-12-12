@@ -26,119 +26,6 @@ $grp Vehicle : "{4E44FD0C0336C9A5}Prefabs/Vehicles/Wheeled/M998/OMA_M1151_armed_
   coords 3501.171 32.854 4450.212
   angles -1.737 -137.302 0
  }
- M1151_noloot_US4 {
-  components {
-   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-    m_sGroupName "US4"
-   }
-  }
-  coords 3479.132 32.318 4427.223
-  angles -1.065 -138.053 0
- }
-}
-$grp Vehicle : "{45DDFA40E1CB6B82}Prefabs/Vehicles/Wheeled/Stryker/M1296/Stryker_Dragoon.et" {
- Stryker_Dragoon1 {
-  components {
-   SCR_UniversalInventoryStorageComponent "{5EAD79DA34C92091}" {
-    MultiSlots {
-     MultiSlotConfiguration "{60DC0D1E57F74707}" {
-      SlotTemplate InventoryStorageSlot Jerrycan {
-       Prefab ""
-      }
-     }
-    }
-   }
-   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-    m_sGroupName "US5"
-   }
-  }
-  coords 3473.887 31.668 4397.539
-  angles 0 -50.966 0
- }
- Stryker_Dragoon2 {
-  components {
-   SCR_UniversalInventoryStorageComponent "{5EAD79DA34C92091}" {
-    MultiSlots {
-     MultiSlotConfiguration "{60DC0D1E57F74707}" {
-      SlotTemplate InventoryStorageSlot Jerrycan {
-       Prefab ""
-      }
-     }
-    }
-   }
-   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-    m_sGroupName "US6"
-   }
-  }
-  coords 3518.804 27.313 4356.6
-  angles 0 -50.966 0
- }
- Stryker_Dragoon3 {
-  components {
-   SCR_UniversalInventoryStorageComponent "{5EAD79DA34C92091}" {
-    MultiSlots {
-     MultiSlotConfiguration "{60DC0D1E57F74707}" {
-      SlotTemplate InventoryStorageSlot Jerrycan {
-       Prefab ""
-      }
-     }
-    }
-   }
-   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-    m_sGroupName "US7"
-   }
-  }
-  coords 3474.257 29.094 4351.667
-  angles 0 37.538 0
- }
- Stryker_Dragoon4 {
-  components {
-   SCR_UniversalInventoryStorageComponent "{5EAD79DA34C92091}" {
-    MultiSlots {
-     MultiSlotConfiguration "{60DC0D1E57F74707}" {
-      SlotTemplate InventoryStorageSlot Jerrycan {
-       Prefab ""
-      }
-     }
-    }
-   }
-   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-    m_sGroupName "US4"
-   }
-  }
-  coords 3473.444 32.219 4420.574
-  angles -1.389 -138.298 0
- }
-}
-$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
- {
-  coords 3523.767 27.094 4362.054
-  m_fWarnRadius 50
-  m_fZoneRadius 74
- }
- {
-  coords 3534.889 34.136 4475.238
-  m_fWarnRadius 50
-  m_fZoneRadius 74
- }
- {
-  coords 3481.127 32.024 4404.03
-  m_fWarnRadius 50
-  m_fZoneRadius 74
- }
- {
-  coords 3101.776 180 1626.577
-  m_fWarnRadius 50
-  m_fZoneRadius 74
- }
- {
-  coords 613.187 19.562 2085.304
- }
- {
-  coords 608.367 14.306 1943.808
- }
-}
-$grp Vehicle : "{4E44FD0C0336C9A5}Prefabs/Vehicles/Wheeled/M998/OMA_M1151_armed_M2HB_no_loot.et" {
  M1151_noloot_SpN1 {
   components {
    LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
@@ -148,7 +35,7 @@ $grp Vehicle : "{4E44FD0C0336C9A5}Prefabs/Vehicles/Wheeled/M998/OMA_M1151_armed_
     "faction affiliation" "RHS_USAF"
    }
   }
-  coords 3105.693 180 1620.162
+  coords 3105.693 180 1623.798
  }
  M1151_noloot_SpN2 {
   components {
@@ -159,10 +46,8 @@ $grp Vehicle : "{4E44FD0C0336C9A5}Prefabs/Vehicles/Wheeled/M998/OMA_M1151_armed_
     "faction affiliation" "RHS_USAF"
    }
   }
-  coords 3099.68 180 1620.226
+  coords 3099.68 180 1623.862
  }
-}
-$grp Vehicle : "{4E44FD0C0336C9A5}Prefabs/Vehicles/Wheeled/M998/OMA_M1151_armed_M2HB_no_loot.et" {
  M1151_noloot_KSb {
   components {
    LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
@@ -198,6 +83,100 @@ $grp Vehicle : "{4E44FD0C0336C9A5}Prefabs/Vehicles/Wheeled/M998/OMA_M1151_armed_
   }
   coords 3495.273 32.611 4443.867
   angles -1.861 -138.298 0
+ }
+}
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ {
+  coords 3523.767 27.094 4362.054
+ }
+ {
+  coords 3534.889 34.136 4475.238
+ }
+ {
+  coords 3481.127 32.024 4404.03
+ }
+ {
+  coords 3101.776 180 1626.577
+ }
+ {
+  coords 613.187 19.562 2085.304
+ }
+ {
+  coords 608.367 14.306 1943.808
+ }
+}
+$grp Vehicle : "{C557B2E969DB2969}Prefabs/Vehicles/Wheeled/Stryker/OMA_Stryker_Dragoon.et" {
+ Stryker_Dragoon1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US5"
+   }
+   SCR_UniversalInventoryStorageComponent "{5EAD79DA34C92091}" {
+    MultiSlots {
+     MultiSlotConfiguration "{60DC0D1E57F74707}" {
+      SlotTemplate InventoryStorageSlot Jerrycan {
+       Prefab ""
+      }
+     }
+    }
+   }
+  }
+  coords 3473.887 31.677 4397.539
+  angles 2.517 -50.978 -0.263
+ }
+ Stryker_Dragoon2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US6"
+   }
+   SCR_UniversalInventoryStorageComponent "{5EAD79DA34C92091}" {
+    MultiSlots {
+     MultiSlotConfiguration "{60DC0D1E57F74707}" {
+      SlotTemplate InventoryStorageSlot Jerrycan {
+       Prefab ""
+      }
+     }
+    }
+   }
+  }
+  coords 3518.804 27.313 4356.6
+  angles 0 -50.966 0
+ }
+ Stryker_Dragoon3 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US7"
+   }
+   SCR_UniversalInventoryStorageComponent "{5EAD79DA34C92091}" {
+    MultiSlots {
+     MultiSlotConfiguration "{60DC0D1E57F74707}" {
+      SlotTemplate InventoryStorageSlot Jerrycan {
+       Prefab ""
+      }
+     }
+    }
+   }
+  }
+  coords 3474.257 29.094 4351.667
+  angles 0 37.538 0
+ }
+ Stryker_Dragoon4 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US4"
+   }
+   SCR_UniversalInventoryStorageComponent "{5EAD79DA34C92091}" {
+    MultiSlots {
+     MultiSlotConfiguration "{60DC0D1E57F74707}" {
+      SlotTemplate InventoryStorageSlot Jerrycan {
+       Prefab ""
+      }
+     }
+    }
+   }
+  }
+  coords 3477.868 32.281 4425.539
+  angles 0 -138.605 0
  }
 }
 $grp SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {

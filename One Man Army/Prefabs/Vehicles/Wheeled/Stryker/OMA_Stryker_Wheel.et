@@ -1,0 +1,17 @@
+GenericEntity : "{3743DAA2C1072117}Prefabs/Vehicles/Wheeled/Stryker/VehParts/Wheels/Stryker_Wheel.et" {
+ ID "4B42E71698F5739C"
+ components {
+  ParametricMaterialInstanceComponent "{69EC76A536C9BB59}" {
+   UserParamOne 60
+   UserParamTwo 60
+  }
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{3F30A5146276A2B9}" {
+     SourceMaterial "STYKER_base_Wheels"
+     AssignedMaterial "{07A38C76A917EDD0}Assets/Vehicles/Wheeled/Stryker/Data/OMA_Stryker_Base_Wheels.emat"
+    }
+   }
+  }
+ }
+}

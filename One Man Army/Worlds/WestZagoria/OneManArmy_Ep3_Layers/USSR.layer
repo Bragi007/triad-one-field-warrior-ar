@@ -274,9 +274,11 @@ Vehicle APC_K17_Berezok_tan1 : "{3A49923FE2A4E0D8}Prefabs/Vehicles/Wheeled/K17/O
 $grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
  {
   coords 616.423 19.563 2088.382
+  m_fWarnRadius 80
  }
  {
   coords 620.67 19.562 1945.085
+  m_fWarnRadius 80
  }
  {
   coords 1651.773 20.016 3813.402

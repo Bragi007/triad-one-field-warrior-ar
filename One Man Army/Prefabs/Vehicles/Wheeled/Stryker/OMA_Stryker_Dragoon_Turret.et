@@ -1,0 +1,21 @@
+Turret : "{DAA1E2C22905F361}Prefabs/Vehicles/Wheeled/Stryker/VehParts/Turrets/Stryker_Dragoon_Turret.et" {
+ ID "51ACD0965653D003"
+ components {
+  ParametricMaterialInstanceComponent "{BA63A99DF7064AE6}" {
+   UserParamOne 60
+   UserParamTwo 60
+   UseUserParamAlpha 0
+  }
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Materials {
+    MaterialAssignClass "{CF8E22085EF3B24A}" {
+     SourceMaterial "Dragoon_Body"
+     AssignedMaterial "{07F2ACBC571C1A3E}Assets/Vehicles/Wheeled/Stryker/Data/OMA_Dragoon_Body.emat"
+    }
+   }
+  }
+  WeaponSlotComponent "{51ACD09C6BFEEE6A}" {
+   WeaponTemplate "{88F5ED35416AE3EF}Prefabs/Weapons/Cannons/Cannon_Mk44/OMA_Cannon_Mk44.et"
+  }
+ }
+}

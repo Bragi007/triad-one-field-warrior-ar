@@ -1,0 +1,8 @@
+GenericEntity : "{D67C285F488B62B1}Prefabs/Weapons/Magazines/Magazine_Mk44/Magazine_Mk44_78rnd_APFSDS.et" {
+ ID "CA6BE4D6BB2D1077"
+ components {
+  MagazineComponent "{CA6BE4D6B4DAFD69}" {
+   AmmoConfig "{221AC9C4F661B76F}Configs/Weapons/Ammo/OMA_Ammo_Mk44.conf"
+  }
+ }
+}

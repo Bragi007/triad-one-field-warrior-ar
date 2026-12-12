@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{4ACA875044F8D07C}Prefabs/Weapons/Ammo/30x165/OMA_Ammo_30mm_APT_3UBR6.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

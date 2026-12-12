@@ -1,0 +1,86 @@
+MatPBRMulti {
+ DirtUserOpacity 1
+ MudUserOpacity 1
+ CavityFromAO 0.3
+ MaskMap "{B30EBB73954A8754}Assets/Vehicles/Wheeled/Stryker/Data/Textures/Stryker_Base_Exterior_Body_GLOBAL_MASK.edds"
+ MaskRedScale 0.85
+ MaskBlueScale 0.9
+ VFXMap "{B7F936C79856E36B}Assets/Vehicles/Wheeled/Stryker/Data/Textures/Stryker_Base_Exterior_Body_VFX.edds"
+ GlobalNMOMap "{C78B336FC4325207}Assets/Vehicles/Wheeled/Stryker/Data/Textures/Stryker_Base_Exterior_Body_NMO.edds"
+ MudOpacity 1.5
+ MudColor 0.094 0.086 0.075 1
+ MudRoughness 2
+ MudMetalness 0
+ MudDetNormal 1.5
+ MudBCRMap "{AE37874A11911124}Assets/_SharedData/Dirt/ST_Mud_01_BCR.edds"
+ MudNMOMap "{96EF3CD8C8E643BA}Assets/_SharedData/Dirt/ST_Mud_01_NMO.edds"
+ MudMaskMap "{816ABEBED1A52FF3}Assets/_SharedData/DetailMask/ST_Mud_01_Mask.edds"
+ MudUVTransform MatUVTransform "{1DC13585BE08BE77}" {
+  TilingU 16
+  TilingV 16
+  Rotation 45.7
+ }
+ DirtOpacity 1.5
+ DirtLayerSharpness 0.3
+ DirtColor 0.13 0.112 0.085 1
+ DirtRoughness 1.6
+ DirtBCRMap "{366028E90066FC57}Assets/_SharedData/Dirt/ST_Dirt_Sand_BCR.edds"
+ DirtMaskMap "{DE18086A9CA88FBA}Assets/_SharedData/DetailMask/ST_Dirt_04_Mask1.edds"
+ DirtUVTransform MatUVTransform "{3084ACA021B668CA}" {
+  TilingU 30
+  TilingV 30
+ }
+ Enabled_4 1
+ Color_4 0.0929 0.0818 0.062 1
+ BCR_4 "{366028E90066FC57}Assets/_SharedData/Dirt/ST_Dirt_Sand_BCR.edds"
+ NMO_4 "{839CBC1678749998}Assets/_SharedData/Metal/ST_MetalPaint_Coated_1m_NMO.edds"
+ MaskSharpness_4 1.2
+ MaskOffset_4 0
+ Mask_4 "{DE18086A9CA88FBA}Assets/_SharedData/DetailMask/ST_Dirt_04_Mask1.edds"
+ UVTransform_4 MatUVTransform "{3D61DD07DD95123A}" {
+  TilingU 6
+  TilingV 6
+ }
+ DetNormal_4 0.3
+ Roughness_4 1.2
+ Metalness_4 0
+ Enabled_3 1
+ Color_3 0.0489 0.0584 0.0417 1
+ BCR_3 "{884C38B4DD0DD84A}Assets/_SharedData/Metal/ST_Metal_Worn_01_BCR.edds"
+ NMO_3 "{B0948326047A8AD4}Assets/_SharedData/Metal/ST_Metal_Worn_01_NMO.edds"
+ MaskSharpness_3 3.4
+ UVTransform_3 MatUVTransform "{1E4A8191A3E777D7}" {
+  TilingU 9
+  TilingV 9
+  Rotation 90
+ }
+ DetNormal_3 0.7
+ Roughness_3 1.55
+ Metalness_3 0
+ Enabled_2 1
+ Color_2 0.0453 0.0548 0.0393 1
+ BCR_2 "{884C38B4DD0DD84A}Assets/_SharedData/Metal/ST_Metal_Worn_01_BCR.edds"
+ NMO_2 "{B0948326047A8AD4}Assets/_SharedData/Metal/ST_Metal_Worn_01_NMO.edds"
+ MaskSharpness_2 0.547
+ MaskOffset_2 0
+ Mask_2 "{A3B4218CCE57A275}Assets/_SharedData/DetailMask/ST_Paint_peeling_03_Mask1.edds"
+ MaskUVScale_2 0.833
+ UVTransform_2 MatUVTransform "{1C49E39461DA829E}" {
+  TilingU 12
+  TilingV 12
+  Rotation 80
+ }
+ DetNormal_2 0.7
+ Roughness_2 1.5
+ Metalness_2 0
+ Color_1 0.026 0.03 0.023 1
+ BCR_1 "{6390F3AA091C74E1}Assets/_SharedData/Metal/ST_MetalPaint_Mate_1m_BCR.edds"
+ NMO_1 "{5E9B5A9AF633BD94}Assets/_SharedData/Metal/ST_Steel_Battered_NMO.edds"
+ UVTransform_1 MatUVTransform "{86385BF7CAA6D56E}" {
+  TilingU 10
+  TilingV 10
+ }
+ DetNormal_1 0.3
+ Roughness_1 2.4
+ Metalness_1 0
+}

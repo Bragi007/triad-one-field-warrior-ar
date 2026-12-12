@@ -1,7 +1,7 @@
 SCR_MapEntity MapEntity : "{731564B66F91B107}Prefabs/World/Game/MapEntity.et" {
  coords 2304 55 2308
  "Map Geometry Data" "{3C83E5DB5DE669AC}West Zagoria/West Zagoria.topo"
- "Satellite background image" "{F4CC9657467C7AA7}West Zagoria/WZMapNew.edds"
+ "Satellite background image" "{5504F31DFDBE7838}UI/Textures/Map/WestZagoria/OMA_WestZagoria_Map.edds"
  {
   CommentEntity {
    coords 0 1 0
