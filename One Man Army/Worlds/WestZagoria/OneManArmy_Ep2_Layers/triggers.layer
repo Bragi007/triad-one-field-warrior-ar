@@ -147,13 +147,6 @@ $grp Vehicle : "{CC3421E8336901A1}Prefabs/Vehicles/Wheeled/M923A1/M923A1_arsenal
      }
     }
    }
-   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
-    FuelNodes {
-     SCR_FuelNode "{5622A70CD4036C5A}" {
-      m_fInitialFuelTankState 0
-     }
-    }
-   }
   }
   coords 3585.896 47.852 3685.837
   angles 0 179.171 0
@@ -167,13 +160,6 @@ $grp Vehicle : "{CC3421E8336901A1}Prefabs/Vehicles/Wheeled/M923A1/M923A1_arsenal
      }
     }
    }
-   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
-    FuelNodes {
-     SCR_FuelNode "{5622A70CD4036C5A}" {
-      m_fInitialFuelTankState 0
-     }
-    }
-   }
   }
   coords 3638.212 47.864 3687.578
   angles 0 179.171 0
@@ -184,13 +170,6 @@ $grp Vehicle : "{CC3421E8336901A1}Prefabs/Vehicles/Wheeled/M923A1/M923A1_arsenal
     Slots {
      RegisteringComponentSlotInfo AmmoBox {
       Prefab "{B063FCB3E439C7AC}Prefabs/Vehicles/Wheeled/M923A1/VehParts/OMA_M923A1_MERDC_arsenal_box_disabled.et"
-     }
-    }
-   }
-   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
-    FuelNodes {
-     SCR_FuelNode "{5622A70CD4036C5A}" {
-      m_fInitialFuelTankState 0
      }
     }
    }
